@@ -387,7 +387,7 @@ if (process.argv.includes('--selftest')) {
     ok(call('ecc_crosswalk', { framework: 'csf2', id: 'PR.DS' }).structuredContent.subdomains.length > 0, 'crosswalk csf -> ecc');
     ok(call('ecc_pdpl_obligations', {}).structuredContent.total === 12, '12 pdpl obligations');
     ok(call('ecc_families', {}).structuredContent.families.length === 6, 'six families');
-    ok(call('ecc_sources', {}).structuredContent.sources.length === 6, 'six sources');
+    ok(call('ecc_sources', {}).structuredContent.sources.length === 7, 'seven sources');
     const a = { schema: core.SCHEMA, status: { '1-1-1': 'implemented', '1-1-2': 'partial', '1-1-3': 'not_implemented', '2-8-1': 'not_applicable' }, notes: {} };
     const rep = call('ecc_readiness_report', { assessment: a }).structuredContent;
     ok(rep.overall.readiness === 50, 'readiness 50 for 1 impl + 1 partial + 1 not-impl');

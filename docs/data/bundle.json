@@ -8,13 +8,13 @@
   "repo": "Rawshan",
   "slug": "rawshan",
   "domain": "rawshan.3li.info",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "tagline_en": "A working register for Saudi Arabia's NCA Essential Cybersecurity Controls",
   "tagline_ar": "سجل عملي لضوابط الأمن السيبراني الأساسية الصادرة عن الهيئة الوطنية للأمن السيبراني",
   "framework_id": "ecc",
   "framework_version": "ECC-2:2024"
  },
- "generated": "2026-09-27",
+ "generated": "2026-12-19",
  "counts": {
   "domains": 4,
   "subdomains": 28,
@@ -1530,6 +1530,16 @@
     "use": {
      "en": "The source of the control IDs, titles and page numbers.",
      "ar": "مصدر معرّفات الضوابط وعناوينها وأرقام صفحاتها."
+    }
+   },
+   {
+    "id": "penalties",
+    "en": "NCA Classification Schedule of Cybersecurity Violations and Corresponding Penalties, October 2026",
+    "ar": "جدول تصنيف مخالفات الأمن السيبراني وما يقابلها من العقوبات الصادر عن الهيئة الوطنية للأمن السيبراني في أكتوبر 2026",
+    "url": "https://cdn.nca.gov.sa/api/public/cms/files/cbd4016d-bb74-45b3-8130-1f049543d1f0_%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D9%85%D8%A7-%D9%8A%D9%82%D8%A7%D8%A8%D9%84%D9%87%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-.pdf",
+    "use": {
+     "en": "What ignoring these controls costs: violation 6 in the schedule, high severity, fined from SAR 15 thousand for a micro enterprise up to SAR 5 million for a large one.",
+     "ar": "ثمن إهمال هذه الضوابط وهو المخالفة 6 في الجدول عالية الجسامة وغرامتها من 15 ألف ريال للمنشأة متناهية الصغر إلى 5 ملايين ريال للمنشأة الكبيرة."
     }
    },
    {

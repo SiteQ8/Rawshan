@@ -43,6 +43,7 @@ The percentage maps to a maturity band: initial below 30, developing from 30, de
 | NIST Cybersecurity Framework 2.0 | One side of the crosswalk |
 | ISO/IEC 27001 | The other side of the crosswalk |
 | NCA National Cryptographic Standards | Referenced by the cryptography controls |
+| NCA schedule of cybersecurity violations and penalties, October 2026 | What non-compliance with the controls costs |
 
 The repository does not copy the NCA's wording. Control IDs, titles and page numbers follow the NCA official English text. The summaries, the crosswalk and the notes are this project's own work, written from the official text as intent, and are kept apart from the official text. Rawshan is independent and is not affiliated with or endorsed by the NCA.
 

@@ -73,7 +73,7 @@ test('PDPL obligations, families and sources are bilingual and follow the rules'
     pair(f.note_en, f.note_ar, `${f.abbr} note`);
     arabicSentence(f.note_ar, `${f.abbr} note`);
   }
-  assert.equal(b.sources.sources.length, 6);
+  assert.equal(b.sources.sources.length, 7);
   pair(b.sources.note.en, b.sources.note.ar, 'sources note');
   arabicSentence(b.sources.note.ar, 'sources note');
   for (const s of b.sources.sources) {

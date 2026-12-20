@@ -8,13 +8,13 @@
   "repo": "Rawshan",
   "slug": "rawshan",
   "domain": "rawshan.3li.info",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "tagline_en": "A working register for Saudi Arabia's NCA Essential Cybersecurity Controls",
   "tagline_ar": "سجل عملي لضوابط الأمن السيبراني الأساسية الصادرة عن الهيئة الوطنية للأمن السيبراني",
   "framework_id": "ecc",
   "framework_version": "ECC-2:2024"
  },
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "counts": {
   "domains": 4,
   "subdomains": 28,
@@ -1574,12 +1574,12 @@
    },
    {
     "id": "ncs",
-    "en": "NCA National Cryptographic Standards",
-    "ar": "المعايير الوطنية للتشفير من الهيئة الوطنية للأمن السيبراني",
-    "url": "https://nca.gov.sa/en/regulatory-documents/",
+    "en": "NCA National Cryptographic Standards (NCS-2:2026)",
+    "ar": "المعايير الوطنية للتشفير من الهيئة الوطنية للأمن السيبراني (NCS-2 لعام 2026)",
+    "url": "https://nca.gov.sa/en/regulatory-documents/frameworks-and-standard-list/ncs/",
     "use": {
-     "en": "Referenced by the cryptography controls.",
-     "ar": "مرجع ضوابط التشفير."
+     "en": "Referenced by the cryptography controls. The NCA replaced the 2020 edition with NCS-2:2026 on 13 December 2026.",
+     "ar": "مرجع ضوابط التشفير وقد أحلت الهيئة الإصدار NCS-2 لعام 2026 محل إصدار 2020 في 13 ديسمبر 2026."
     }
    }
   ]

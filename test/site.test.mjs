@@ -46,3 +46,9 @@ test('the every-visit disclaimer is shown unconditionally', () => {
   // no acknowledgement gate stored in localStorage that would suppress it
   assert.ok(!/disclaimer.*localStorage|localStorage.*disclaimer/i.test(app), 'popup is not gated by storage');
 });
+
+test('the keyboard stays on the control that was just marked', () => {
+  // the register is drawn again after every answer, which would throw the focus back to the top of the page
+  assert.match(app, /saveAssessment\(\);\s*renderRegister\(\);\s*refocus\(id, st, at\);/);
+  assert.match(app, /renderRegister\(\);\s*\$\(`\.seg-btn\[data-filter="\$\{state\.filter\}"\]`\)\.focus/);
+});

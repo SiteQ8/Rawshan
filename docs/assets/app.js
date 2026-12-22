@@ -398,6 +398,15 @@ function flash(msg) {
   flash._t = setTimeout(() => { f.hidden = true; }, 1800);
 }
 
+// The list is drawn again after every answer, so the button that was pressed is found again and the keyboard stays on it.
+// Under a filter the control may have left the list. Then the one that took its place is next.
+function refocus(id, st, at) {
+  const rows = $$('.ctrl');
+  const btn = $(`.st-btn[data-id="${CSS.escape(id)}"][data-st="${st}"]`)
+    || (rows.length ? $('.st-btn', rows[Math.min(at, rows.length - 1)]) : $('#q'));
+  btn.focus({ preventScroll: true });
+}
+
 function onClick(e) {
   const tab = e.target.closest('#tabs [role="tab"]');
   if (tab) { showTab(tab.dataset.tab); return; }
@@ -419,11 +428,12 @@ function onClick(e) {
   if (btn.id === 'lang-toggle') return;
 
   if (act === 'status') {
-    const id = btn.dataset.id, st = btn.dataset.st;
+    const id = btn.dataset.id, st = btn.dataset.st, at = $$('.ctrl').indexOf(btn.closest('.ctrl'));
     if (state.a.status[id] === st) delete state.a.status[id];
     else state.a.status[id] = st;
     saveAssessment();
     renderRegister();
+    refocus(id, st, at);
     return;
   }
   if (act === 'note-toggle') {
@@ -437,6 +447,7 @@ function onClick(e) {
   if (act === 'filter') {
     state.filter = btn.dataset.filter;
     renderRegister();
+    $(`.seg-btn[data-filter="${state.filter}"]`).focus({ preventScroll: true });
     return;
   }
   if (act === 'reset') {

@@ -247,7 +247,7 @@
    "title_en": "Cybersecurity Incident and Threat Management",
    "title_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
    "objective_en": "Detect, handle and learn from cybersecurity incidents and act on threat intelligence.",
-   "objective_ar": "اكتشاف حوادث الأمن السيبراني والتعامل معها والتعلم منها، والاستفادة من معلومات التهديدات.",
+   "objective_ar": "اكتشاف حوادث الأمن السيبراني والتعامل معها والتعلم منها، والاستفادة من استخبارات التهديدات.",
    "page": 29
   },
   {
@@ -903,7 +903,7 @@
    "id": "2-13-3",
    "subdomain": "2-13",
    "summary_en": "Cover essentials such as incident response and escalation plans and use of threat intelligence.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى خطط الاستجابة للحوادث والتصعيد والاستفادة من معلومات التهديدات.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى خطط الاستجابة للحوادث والتصعيد والاستفادة من استخبارات التهديدات.",
    "page": 30
   },
   {
@@ -959,7 +959,7 @@
    "id": "2-15-3",
    "subdomain": "2-15",
    "summary_en": "Cover essentials such as a web application firewall, secure development and multi-tier protection.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار حماية تطبيقات الويب والتطوير الآمن والحماية متعددة الطبقات.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار تطبيقات الويب والتطوير الآمن والحماية متعددة الطبقات.",
    "page": 31
   },
   {

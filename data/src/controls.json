@@ -606,7 +606,7 @@
    "id": "2-13-3",
    "subdomain": "2-13",
    "summary_en": "Cover essentials such as incident response and escalation plans and use of threat intelligence.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى خطط الاستجابة للحوادث والتصعيد والاستفادة من معلومات التهديدات.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى خطط الاستجابة للحوادث والتصعيد والاستفادة من استخبارات التهديدات.",
    "page": 30
   },
   {
@@ -662,7 +662,7 @@
    "id": "2-15-3",
    "subdomain": "2-15",
    "summary_en": "Cover essentials such as a web application firewall, secure development and multi-tier protection.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار حماية تطبيقات الويب والتطوير الآمن والحماية متعددة الطبقات.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار تطبيقات الويب والتطوير الآمن والحماية متعددة الطبقات.",
    "page": 31
   },
   {

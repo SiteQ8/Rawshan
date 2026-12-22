@@ -117,6 +117,13 @@ function matchesFilter(id) {
   }
 }
 function pct(v) { return v == null ? '-' : v + '%'; }
+// The word after a number of controls: Arabic takes the plural from 3 to 10, then the singular.
+function controls(n) {
+  if (state.lang !== 'ar') return n === 1 ? 'control' : 'controls';
+  const r = n % 100;
+  if (r >= 3 && r <= 10) return 'ضوابط';
+  return r > 10 ? 'ضابطا' : 'ضابط';
+}
 
 /* ---------- register ---------- */
 function renderSummary() {
@@ -135,7 +142,7 @@ function renderSummary() {
     `<div class="summary-top">`
     + `<div class="overall"><div class="big ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness))}</div>`
     + `<span class="lbl">${esc(t('readiness.overall'))}</span>`
-    + (bandLbl ? `<span class="band-chip">${esc(bandLbl)}</span>` : '')
+    + (bandLbl ? `<span class="band">${esc(bandLbl)}</span>` : '')
     + `<p class="assessed">${esc(t('readiness.assessed', { n: ev.assessedTotal, total: ev.total }))}</p></div>`
     + `<div class="dombars">${doms}</div></div>`;
   $$('#summary .track > i').forEach((i) => { i.style.setProperty('width', i.dataset.w + '%'); });
@@ -202,14 +209,15 @@ function renderRows() {
       domVisible += rows.length;
       const sTitle = state.lang === 'ar' ? s.title_ar : s.title_en;
       const sObj = state.lang === 'ar' ? s.objective_ar : s.objective_en;
-      domInner += `<div class="subdomain" id="sub-${esc(s.id)}"><div class="sub-head"><span class="scode">${esc(s.id)}</span>`
-        + `<h4>${esc(sTitle)}</h4><p class="obj">${esc(sObj)}</p></div>`
+      domInner += `<div class="subdomain" id="sub-${esc(s.id)}"><div class="sub-head">`
+        + `<h4><span class="scode">${esc(s.id)}</span> ${esc(sTitle)}</h4><p class="obj">${esc(sObj)}</p></div>`
         + rows.map(controlRow).join('') + `</div>`;
     }
     if (!domInner) continue;
     const total = (IX.byDomain.get(d.id) || []).length;
+    const meta = domVisible === total ? `${total} ${controls(total)}` : `<span dir="ltr">${domVisible} / ${total}</span>`;
     out += `<section class="domain" id="dom-${esc(d.id)}"><div class="domain-head"><span class="dcode">${esc(d.id)}</span>`
-      + `<h3>${esc(dTitle)}</h3><span class="dmeta">${esc(t('register.controlsIn', { n: domVisible }))} / ${total}</span></div>`
+      + `<h3>${esc(dTitle)}</h3><span class="dmeta">${meta}</span></div>`
       + domInner + `</section>`;
   }
   const rowsEl = $('#rows');
@@ -243,18 +251,14 @@ function renderRegister() {
 
 /* ---------- applicability ---------- */
 function renderApplicability() {
-  const fams = BUNDLE.families.map((f) => {
-    const name = state.lang === 'ar' ? f.ar : f.en;
-    const who = state.lang === 'ar' ? f.who_ar : f.who_en;
-    const tag = f.baseline
-      ? `<span class="tag covered">${esc(t('appl.covered'))}</span>`
-      : `<span class="tag separate">${esc(t('appl.separate'))}</span>`;
-    return `<div class="fam ${f.baseline ? 'baseline' : ''}"><div class="fam-top"><span class="abbr">${esc(f.abbr)}</span><h3>${esc(name)}</h3></div>`
-      + `<p class="who-l">${esc(t('appl.who'))}</p><p class="who">${esc(who)}</p>${tag}</div>`;
-  }).join('');
+  const ar = state.lang === 'ar';
+  const fams = BUNDLE.families.map((f) => `<tr${f.baseline ? ' class="baseline"' : ''}>`
+    + `<th scope="row"><span class="abbr">${esc(f.abbr)}</span> ${esc(ar ? f.ar : f.en)}</th>`
+    + `<td>${esc(ar ? f.who_ar : f.who_en)}</td>`
+    + `<td class="fam-note">${esc(ar ? f.note_ar : f.note_en)}</td></tr>`).join('');
   $('#panel-applicability').innerHTML =
     `<div class="panel-head"><h2>${esc(t('appl.title'))}</h2><p>${esc(t('appl.intro'))}</p></div>`
-    + `<div class="appl-grid">${fams}</div>`;
+    + `<table class="fam-table"><thead><tr><th scope="col">${esc(t('appl.name'))}</th><th scope="col">${esc(t('appl.who'))}</th><th scope="col">${esc(t('note.title'))}</th></tr></thead><tbody>${fams}</tbody></table>`;
 }
 
 /* ---------- crosswalk ---------- */
@@ -263,20 +267,19 @@ function renderCrosswalk() {
   const rows = BUNDLE.subdomains.map((s) => {
     const cw = IX.crosswalk.get(s.id) || { iso: [], csf: [] };
     const title = state.lang === 'ar' ? s.title_ar : s.title_en;
-    const chips = (arr) => arr.map((x) => `<span class="chip">${esc(x)}</span>`).join('') || '<span class="chip">-</span>';
-    return `<div class="cw-row"><div class="cw-sub"><span class="sc">${esc(s.id)}</span><h4>${esc(title)}</h4></div>`
-      + `<div class="cw-col"><div class="cl">${esc(t('cw.iso'))}</div><div class="chips">${chips(cw.iso)}</div></div>`
-      + `<div class="cw-col"><div class="cl">${esc(t('cw.csf'))}</div><div class="chips">${chips(cw.csf)}</div></div></div>`;
+    const refs = (arr) => (arr.length ? arr.map((x) => `<span class="ref">${esc(x)}</span>`).join('') : '-');
+    return `<tr><th scope="row"><span class="scode">${esc(s.id)}</span> ${esc(title)}</th>`
+      + `<td data-k="${esc(t('cw.iso'))}">${refs(cw.iso)}</td><td data-k="${esc(t('cw.csf'))}">${refs(cw.csf)}</td></tr>`;
   }).join('');
-  $('#cw-list').innerHTML = rows;
+  $('#cw-list').innerHTML = `<table class="cw-table"><thead><tr><th scope="col">${esc(t('cw.sub'))}</th><th scope="col">${esc(t('cw.iso'))}</th><th scope="col">${esc(t('cw.csf'))}</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 
 /* ---------- pdpl ---------- */
 function renderPdpl() {
-  const items = BUNDLE.pdpl.map((o) => `<div class="pd-item"><p>${esc(state.lang === 'ar' ? o.ar : o.en)}</p></div>`).join('');
+  const items = BUNDLE.pdpl.map((o) => `<li>${esc(state.lang === 'ar' ? o.ar : o.en)}</li>`).join('');
   $('#panel-pdpl').innerHTML =
     `<div class="panel-head"><h2>${esc(t('pd.title'))}</h2><p>${esc(t('pd.intro'))}</p></div>`
-    + `<div class="pd-grid">${items}</div>`;
+    + `<ul class="pd-list">${items}</ul>`;
 }
 
 /* ---------- report ---------- */
@@ -295,16 +298,15 @@ function renderReport() {
       + `<td class="num">${d.counts.implemented}</td><td class="num">${d.counts.partial}</td>`
       + `<td class="num">${d.counts.not_implemented}</td><td class="num">${d.counts.not_applicable}</td></tr>`;
   }
-  const today = new Date().toISOString().slice(0, 10);
+  const today = new Date().toLocaleDateString(state.lang === 'ar' ? 'ar-SA-u-ca-gregory-nu-latn' : 'en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
   $('#panel-report').innerHTML =
     `<div class="panel-head"><h2>${esc(t('report.title'))}</h2><p>${esc(t('report.intro'))}</p></div>`
     + `<div class="report-card">`
     + `<div class="report-actions"><button type="button" class="btn" data-act="export">${esc(t('report.export'))}</button>`
     + `<button type="button" class="btn" data-act="print">${esc(t('report.print'))}</button>`
     + `<span class="assessed">${esc(t('report.generated', { d: today }))}</span></div>`
-    + `<div class="overall"><div class="big ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness))}</div>`
-    + `<span class="lbl">${esc(t('readiness.overall'))} · ${esc(bandLbl)}</span></div>`
     + `<div class="rep-grid">`
+    + `<div class="rep-stat lead"><div class="n ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness))}</div><div class="k">${esc(t('readiness.overall'))}${o.band ? (state.lang === 'ar' ? '، ' : ', ') + esc(bandLbl) : ''}</div></div>`
     + stat(c.implemented, 'met', 'status.implemented')
     + stat(c.partial, 'partial', 'status.partial')
     + stat(c.not_implemented, 'gap', 'status.notimplemented')
@@ -328,7 +330,7 @@ function renderAbout() {
     + `<p>${esc(t('about.how'))}</p>`
     + `<p class="disc">${esc(t('about.disclaimer'))}</p>`
     + `<h3>${esc(t('about.nameTitle'))}</h3><p>${esc(t('about.name'))}</p>`
-    + `<h3>${esc(t('about.source'))}</h3><p>${esc(t('about.source'))}</p>`
+    + `<h3>${esc(t('about.sourceTitle'))}</h3><p>${esc(t('about.source'))}</p>`
     + `<h3>${esc(t('about.sources'))}</h3><ul>${srcRows}</ul>`
     + `<h3>${esc(t('about.code'))}</h3><p><a href="https://github.com/${esc(p.owner)}/${esc(p.repo)}" target="_blank" rel="noopener">github.com/${esc(p.owner)}/${esc(p.repo)}</a></p>`
     + `<p>${esc(t('about.mcp'))}</p></div>`;
@@ -443,7 +445,7 @@ function onClick(e) {
       state.notesOpen.clear();
       saveAssessment();
       renderRegister();
-      flash(t('action.reset'));
+      flash(t('action.cleared'));
     }
     return;
   }

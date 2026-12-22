@@ -15,7 +15,7 @@
       "title_en": "Cybersecurity Management",
       "title_ar": "إدارة الأمن السيبراني",
       "objective_en": "Make sure the authorized official supports running and managing the entity's cybersecurity programs.",
-      "objective_ar": "ضمان دعم الرئيس المخوّل لتنفيذ برامج الأمن السيبراني في الجهة وإدارتها.",
+      "objective_ar": "التأكد من دعم صاحب الصلاحية لتنفيذ برامج الأمن السيبراني في الجهة وإدارتها.",
       "page": 16
     },
     {
@@ -24,7 +24,7 @@
       "title_en": "Cybersecurity Policies and Procedures",
       "title_ar": "سياسات الأمن السيبراني وإجراءاته",
       "objective_en": "Document the cybersecurity requirements and communicate them so the entity can comply.",
-      "objective_ar": "توثيق متطلبات الأمن السيبراني ونشرها لتتمكن الجهة من الالتزام بها.",
+      "objective_ar": "توثيق متطلبات الأمن السيبراني ونشرها حتى تلتزم بها الجهة.",
       "page": 17
     },
     {
@@ -51,7 +51,7 @@
       "title_en": "Cybersecurity in Information and Technology Project Management",
       "title_ar": "الأمن السيبراني في إدارة مشاريع تقنية المعلومات",
       "objective_en": "Build cybersecurity requirements into technology projects and change management from the start.",
-      "objective_ar": "تضمين متطلبات الأمن السيبراني في مشاريع التقنية وإدارة التغيير منذ البداية.",
+      "objective_ar": "إدخال متطلبات الأمن السيبراني في مشاريع التقنية وإدارة التغيير منذ البداية.",
       "page": 18
     },
     {
@@ -60,7 +60,7 @@
       "title_en": "Compliance with Cybersecurity Standards, Laws and Regulations",
       "title_ar": "الالتزام بمعايير الأمن السيبراني وتشريعاته",
       "objective_en": "Keep the cybersecurity program aligned with the relevant national and international obligations.",
-      "objective_ar": "إبقاء برنامج الأمن السيبراني متوافقًا مع الالتزامات الوطنية والدولية ذات العلاقة.",
+      "objective_ar": "إبقاء برنامج الأمن السيبراني متوافقا مع الالتزامات الوطنية والدولية ذات العلاقة.",
       "page": 19
     },
     {
@@ -69,7 +69,7 @@
       "title_en": "Periodical Cybersecurity Review and Audit",
       "title_ar": "المراجعة والتدقيق الدوري للأمن السيبراني",
       "objective_en": "Review and audit the cybersecurity controls periodically to confirm they are in place and effective.",
-      "objective_ar": "مراجعة ضوابط الأمن السيبراني وتدقيقها دوريًا للتأكد من تطبيقها وفاعليتها.",
+      "objective_ar": "مراجعة ضوابط الأمن السيبراني وتدقيقها دوريا للتأكد من أنها مطبقة وفعالة.",
       "page": 19
     },
     {
@@ -78,7 +78,7 @@
       "title_en": "Cybersecurity in Human Resources",
       "title_ar": "الأمن السيبراني في الموارد البشرية",
       "objective_en": "Cover cybersecurity before, during and after employment so people do not become a weak point.",
-      "objective_ar": "تغطية الأمن السيبراني قبل التوظيف وأثناءه وبعد انتهائه حتى لا يصبح الأفراد نقطة ضعف.",
+      "objective_ar": "شمول الأمن السيبراني ما قبل التوظيف وأثناءه وما بعده، حتى لا يصبح الأفراد نقطة ضعف.",
       "page": 20
     },
     {
@@ -87,7 +87,7 @@
       "title_en": "Cybersecurity Awareness and Training Program",
       "title_ar": "برنامج التوعية والتدريب بالأمن السيبراني",
       "objective_en": "Raise cybersecurity awareness and give staff the training their roles need.",
-      "objective_ar": "رفع الوعي بالأمن السيبراني وتزويد الموظفين بالتدريب الذي تتطلبه أدوارهم.",
+      "objective_ar": "رفع الوعي بالأمن السيبراني، وتدريب الموظفين على ما تتطلبه أدوارهم.",
       "page": 21
     },
     {
@@ -105,7 +105,7 @@
       "title_en": "Identity and Access Management",
       "title_ar": "إدارة الهويات والصلاحيات",
       "objective_en": "Give the right people the right access, verify identity and review privileges over time.",
-      "objective_ar": "منح الأشخاص المناسبين الصلاحيات المناسبة والتحقق من الهوية ومراجعة الصلاحيات مع الوقت.",
+      "objective_ar": "منح الصلاحية المناسبة لمن يحتاج إليها والتحقق من هويته ومراجعة الصلاحيات دوريا.",
       "page": 22
     },
     {
@@ -123,7 +123,7 @@
       "title_en": "Email Protection",
       "title_ar": "حماية البريد الإلكتروني",
       "objective_en": "Protect email against phishing, spoofing and malware and authenticate messages.",
-      "objective_ar": "حماية البريد الإلكتروني من التصيد والانتحال والبرمجيات الخبيثة والمصادقة على الرسائل.",
+      "objective_ar": "حماية البريد الإلكتروني من التصيد والانتحال والبرمجيات الخبيثة ومصادقة الرسائل.",
       "page": 24
     },
     {
@@ -141,7 +141,7 @@
       "title_en": "Mobile Devices Security",
       "title_ar": "أمن الأجهزة المحمولة",
       "objective_en": "Secure mobile devices and remote work, including bring your own device, and protect their data.",
-      "objective_ar": "تأمين الأجهزة المحمولة والعمل عن بعد بما في ذلك الأجهزة الشخصية وحماية بياناتها.",
+      "objective_ar": "تأمين الأجهزة المحمولة والشخصية والعمل عن بعد وحماية ما فيها من بيانات.",
       "page": 25
     },
     {
@@ -168,7 +168,7 @@
       "title_en": "Backup and Recovery Management",
       "title_ar": "إدارة النسخ الاحتياطي والاسترجاع",
       "objective_en": "Back up critical data and systems and test that they can be restored.",
-      "objective_ar": "إجراء نسخ احتياطي للبيانات والأنظمة الحرجة واختبار القدرة على استرجاعها.",
+      "objective_ar": "نسخ البيانات والأنظمة الحرجة احتياطيا والتأكد من إمكان استرجاعها.",
       "page": 27
     },
     {
@@ -186,7 +186,7 @@
       "title_en": "Penetration Testing",
       "title_ar": "اختبار الاختراق",
       "objective_en": "Test defenses through planned penetration testing and fix what it finds.",
-      "objective_ar": "اختبار الدفاعات عبر اختبار اختراق مخطط له ومعالجة ما يكشفه.",
+      "objective_ar": "اختبار الدفاعات باختبار اختراق مخطط له ومعالجة ما يكشفه.",
       "page": 28
     },
     {
@@ -195,7 +195,7 @@
       "title_en": "Cybersecurity Event Logs and Monitoring Management",
       "title_ar": "إدارة سجلات أحداث الأمن السيبراني ومراقبتها",
       "objective_en": "Collect, protect and monitor security event logs to detect activity early.",
-      "objective_ar": "جمع سجلات أحداث الأمن السيبراني وحمايتها ومراقبتها لاكتشاف النشاط مبكرًا.",
+      "objective_ar": "جمع سجلات أحداث الأمن السيبراني وحمايتها ومراقبتها حتى تكتشف الأنشطة مبكرا.",
       "page": 29
     },
     {
@@ -204,7 +204,7 @@
       "title_en": "Cybersecurity Incident and Threat Management",
       "title_ar": "إدارة حوادث وتهديدات الأمن السيبراني",
       "objective_en": "Detect, handle and learn from cybersecurity incidents and act on threat intelligence.",
-      "objective_ar": "اكتشاف حوادث الأمن السيبراني والتعامل معها والتعلم منها والاستفادة من معلومات التهديدات.",
+      "objective_ar": "اكتشاف حوادث الأمن السيبراني والتعامل معها والتعلم منها، والاستفادة من معلومات التهديدات.",
       "page": 29
     },
     {
@@ -222,7 +222,7 @@
       "title_en": "Web Application Security",
       "title_ar": "أمن تطبيقات الويب",
       "objective_en": "Secure external web applications against common attacks throughout their lifecycle.",
-      "objective_ar": "تأمين تطبيقات الويب الخارجية ضد الهجمات الشائعة طوال دورة حياتها.",
+      "objective_ar": "حماية تطبيقات الويب الخارجية من الهجمات الشائعة طوال دورة حياتها.",
       "page": 31
     },
     {
@@ -231,7 +231,7 @@
       "title_en": "Cybersecurity Resilience Aspects of Business Continuity Management (BCM)",
       "title_ar": "جوانب صمود الأمن السيبراني في إدارة استمرارية الأعمال",
       "objective_en": "Build cybersecurity resilience into business continuity so cyber events do not stop critical services.",
-      "objective_ar": "تضمين صمود الأمن السيبراني في استمرارية الأعمال حتى لا توقف الأحداث السيبرانية الخدمات الحرجة.",
+      "objective_ar": "إدخال صمود الأمن السيبراني في استمرارية الأعمال، حتى لا توقف الأحداث السيبرانية الخدمات الحرجة.",
       "page": 32
     },
     {
@@ -240,7 +240,7 @@
       "title_en": "Third-Party Cybersecurity",
       "title_ar": "الأمن السيبراني للأطراف الخارجية",
       "objective_en": "Manage the cybersecurity risk that third parties and outsourcing bring to the entity.",
-      "objective_ar": "إدارة مخاطر الأمن السيبراني التي يجلبها الأطراف الخارجية والإسناد إلى الجهة.",
+      "objective_ar": "إدارة مخاطر الأمن السيبراني التي تأتي من الأطراف الخارجية ومن الإسناد.",
       "page": 49
     },
     {

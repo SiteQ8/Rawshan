@@ -10,21 +10,24 @@ const stripPlaceholders = (s) => s.replace(/\{[^}]*\}/g, '');
 export const sentencePeriods = (s) => (stripPlaceholders(s).match(/\./g) || []).length;
 export const digits = (s) => (stripPlaceholders(s).match(/\d+/g) || []).sort();
 
-// An Arabic sentence: ends with a single period, no Arabic or Latin mid-clause punctuation, Latin tokens start uppercase or digit.
+// Arabic commas sit against the word before them and take one space after; the semicolon is not used.
+export const badComma = (s) => /؛|\s،|،(?!\s)|،\s\s/.test(s);
+
+// An Arabic sentence: ends with a single period, Arabic commas only, Latin tokens start uppercase or digit.
 export function arabicSentence(ar, where) {
   assert.ok(ARABIC.test(ar), `${where}: Arabic text expected`);
   assert.ok(ar.trim().endsWith('.'), `${where}: must end with a period`);
   assert.equal(sentencePeriods(ar), 1, `${where}: a period may only close the sentence`);
-  assert.ok(!/[،؛]/.test(ar), `${where}: no Arabic comma or semicolon`);
-  assert.ok(!/[,;:]/.test(stripPlaceholders(ar)), `${where}: join clauses with connectives, not Latin punctuation`);
+  assert.ok(!badComma(ar), `${where}: spacing of a comma, or a semicolon`);
+  assert.ok(!/[,;:]/.test(stripPlaceholders(ar)), `${where}: Latin punctuation in an Arabic sentence`);
   for (const tok of stripPlaceholders(ar).match(/[A-Za-z][A-Za-z0-9/&+-]*/g) || []) assert.match(tok, /^[A-Z0-9]/, `${where}: stray lowercase Latin word "${tok}"`);
 }
 
-// An Arabic label (title): no periods at all, same punctuation and token rules.
+// An Arabic label (title): no periods at all, the same rules for commas and Latin words.
 export function arabicLabel(ar, where) {
   assert.ok(ARABIC.test(ar), `${where}: Arabic text expected`);
   assert.equal(sentencePeriods(ar), 0, `${where}: a title should carry no period`);
-  assert.ok(!/[،؛]/.test(ar), `${where}: no Arabic comma or semicolon`);
+  assert.ok(!badComma(ar), `${where}: spacing of a comma, or a semicolon`);
   assert.ok(!/[,;:]/.test(ar), `${where}: no Latin punctuation in a title`);
   for (const tok of ar.match(/[A-Za-z][A-Za-z0-9/&+-]*/g) || []) assert.match(tok, /^[A-Z0-9]/, `${where}: stray lowercase Latin word "${tok}"`);
 }

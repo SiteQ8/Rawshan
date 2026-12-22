@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { bundle as b, root, ARABIC, sentencePeriods, digits, textFiles, arabicSentence, arabicLabel, pair } from './helpers.mjs';
+import { bundle as b, root, ARABIC, sentencePeriods, digits, textFiles, arabicSentence, arabicLabel, badComma, pair } from './helpers.mjs';
 
 test('bundle is generated from data/src and up to date', () => {
   const r = spawnSync(process.execPath, [join(root, 'scripts/build.mjs'), '--check'], { encoding: 'utf8' });
@@ -90,7 +90,7 @@ test('UI strings exist in both languages and Arabic follows the rules', () => {
     assert.ok(v.en && v.ar, k);
     assert.deepEqual(digits(v.ar), digits(v.en), `${k}: numbers match`);
     if (ARABIC.test(v.ar)) {
-      assert.ok(!/[،؛]/.test(v.ar), `${k}: no Arabic comma or semicolon`);
+      assert.ok(!badComma(v.ar), `${k}: spacing of a comma, or a semicolon`);
       const p = sentencePeriods(v.ar);
       if (p) { assert.equal(p, 1, `${k}: one sentence only`); assert.ok(v.ar.trim().endsWith('.'), `${k}: period only at the end`); }
     }

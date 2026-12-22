@@ -1,7 +1,7 @@
 {
   "note": {
-    "en": "Rawshan is an independent tool. The controls belong to the NCA. Control IDs, titles and page numbers follow the NCA official English text of ECC-2:2024. Summaries, crosswalks and notes are this project's own work and are kept apart from the official text.",
-    "ar": "روشن أداة مستقلة والضوابط ملك للهيئة الوطنية للأمن السيبراني حيث تستند معرّفات الضوابط وعناوينها وأرقام صفحاتها إلى النص الإنجليزي الرسمي للإصدار ECC-2 لعام 2024 أما الملخصات والمقابلات والملاحظات فهي عمل خاص بهذا المشروع مفصول عن النص الرسمي."
+    "en": "Rawshan is an independent tool. The controls belong to the NCA. Control numbers, titles and page numbers follow the NCA official English text of ECC-2:2024. The summaries, mappings and notes are our own work and are kept apart from the official text.",
+    "ar": "روشن أداة مستقلة والضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقام الضوابط وعناوينها وأرقام صفحاتها من النص الإنجليزي الرسمي للإصدار ECC-2 لعام 2024، أما الملخصات والمقابلات والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
   },
   "sources": [
     {
@@ -11,7 +11,7 @@
       "url": "https://nca.gov.sa/en/regulatory-documents/controls-list/ecc/",
       "use": {
         "en": "The framework this register is built on.",
-        "ar": "الإطار الذي بُني عليه هذا السجل."
+        "ar": "الإطار الذي بني عليه هذا السجل."
       }
     },
     {
@@ -20,8 +20,8 @@
       "ar": "وثيقة ECC-2 لعام 2024 الرسمية باللغة الإنجليزية",
       "url": "https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf",
       "use": {
-        "en": "The source of the control IDs, titles and page numbers.",
-        "ar": "مصدر معرّفات الضوابط وعناوينها وأرقام صفحاتها."
+        "en": "The source of the control numbers, titles and page numbers.",
+        "ar": "مصدر أرقام الضوابط وعناوينها وأرقام صفحاتها."
       }
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://cdn.nca.gov.sa/api/public/cms/files/cbd4016d-bb74-45b3-8130-1f049543d1f0_%D8%AC%D8%AF%D9%88%D9%84-%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D9%85%D8%A7-%D9%8A%D9%82%D8%A7%D8%A8%D9%84%D9%87%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-.pdf",
       "use": {
         "en": "What ignoring these controls costs: violation 6 in the schedule, high severity, fined from SAR 15 thousand for a micro enterprise up to SAR 5 million for a large one.",
-        "ar": "ثمن إهمال هذه الضوابط وهو المخالفة 6 في الجدول عالية الجسامة وغرامتها من 15 ألف ريال للمنشأة متناهية الصغر إلى 5 ملايين ريال للمنشأة الكبيرة."
+        "ar": "ما يترتب على إهمال هذه الضوابط، وهو المخالفة 6 في الجدول، عالية الجسامة، وغرامتها من 15 ألف ريال للمنشأة متناهية الصغر إلى 5 ملايين ريال للمنشأة الكبيرة."
       }
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://nca.gov.sa/en/regulatory-documents/frameworks-and-standard-list/ncs/",
       "use": {
         "en": "Referenced by the cryptography controls. The NCA replaced the 2020 edition with NCS-2:2026 on 13 December 2026.",
-        "ar": "مرجع ضوابط التشفير وقد أحلت الهيئة الإصدار NCS-2 لعام 2026 محل إصدار 2020 في 13 ديسمبر 2026."
+        "ar": "مرجع ضوابط التشفير، وقد أحلت الهيئة الإصدار NCS-2 لعام 2026 محل إصدار 2020 في 13 ديسمبر 2026."
       }
     }
   ]

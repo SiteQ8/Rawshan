@@ -43,7 +43,7 @@ const tools = [
   {
     name: 'ecc_get_control',
     title: 'Get one ECC control',
-    description: 'Get a control by ID (for example "2-8-3", "2.8.3" or "283"): its own-words summary, subdomain, domain, official page, and ISO 27001 and NIST CSF 2.0 mapping. Summaries are this project\'s wording; the official text is at the page given.',
+    description: 'Get a control by ID (for example "2-8-3", "2.8.3" or "283"): its summary, subdomain, domain and official page, with the ISO 27001 and NIST CSF 2.0 references. The summaries were written for this register, and the official text is on the page given.',
     inputSchema: { type: 'object', properties: { id: { type: 'string', description: 'Control ID such as "1-5-1".' }, lang: LANG, response_format: FORMAT }, required: ['id'], additionalProperties: false },
     annotations: RO,
   },
@@ -65,7 +65,7 @@ const tools = [
   {
     name: 'ecc_crosswalk',
     title: 'Crosswalk between frameworks',
-    description: 'Map in either direction at the subdomain level. framework "ecc" with a subdomain code ("2-8") returns its ISO 27001 and NIST CSF 2.0 references. framework "iso27001" with a reference ("A.8.24") returns the ECC subdomains mapped to it. framework "csf2" with a category ("PR.DS") returns the ECC subdomains mapped to it. The mapping is this project\'s analysis, not an official NCA mapping.',
+    description: 'Map in either direction at the subdomain level. framework "ecc" with a subdomain code ("2-8") returns its ISO 27001 and NIST CSF 2.0 references. framework "iso27001" with a reference ("A.8.24") returns the ECC subdomains mapped to it. framework "csf2" with a category ("PR.DS") returns the ECC subdomains mapped to it. The mapping was made for this register and is not an official NCA mapping.',
     inputSchema: {
       type: 'object',
       properties: { framework: { type: 'string', enum: ['ecc', 'iso27001', 'csf2'] }, id: { type: 'string' }, lang: LANG, response_format: FORMAT },
@@ -77,7 +77,7 @@ const tools = [
   {
     name: 'ecc_pdpl_obligations',
     title: 'PDPL obligations',
-    description: 'List the core obligations from the Saudi Personal Data Protection Law that sit alongside the ECC. Optionally filter by words.',
+    description: 'List the main duties in the Saudi Personal Data Protection Law that sit beside the ECC. Optionally filter by words.',
     inputSchema: { type: 'object', properties: { query: { type: 'string' }, lang: LANG, response_format: FORMAT }, additionalProperties: false },
     annotations: RO,
   },
@@ -91,7 +91,7 @@ const tools = [
   {
     name: 'ecc_readiness_report',
     title: 'Readiness report for an assessment',
-    description: 'Evaluate an assessment object saved by the web app (schema "ecc-register/1"): overall and per-domain readiness, a maturity band, status counts and a prioritized gap list. Paged over gaps.',
+    description: 'Evaluate an assessment object saved by the web app (schema "ecc-register/1"): overall and per-domain readiness, a level, status counts and the gaps in order of priority. The gaps are paged.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -106,7 +106,7 @@ const tools = [
   {
     name: 'ecc_sources',
     title: 'Official sources',
-    description: 'List the official sources this register is built on, with links, and the provenance note that separates the official text from this project\'s own work.',
+    description: 'List the official sources with their links, and the note on what is official text and what was written for this register.',
     inputSchema: { type: 'object', properties: { lang: LANG, response_format: FORMAT }, additionalProperties: false },
     annotations: RO,
   },
@@ -344,7 +344,7 @@ function handle(msg) {
         protocolVersion: SUPPORTED.includes(asked) ? asked : SUPPORTED[0],
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: pkg.name, title: `${bundle.project.name_en} MCP server`, version: pkg.version },
-        instructions: 'Read-only tools for Saudi Arabia\'s NCA Essential Cybersecurity Controls (ECC-2:2024): domains, subdomains and controls with their summaries, a crosswalk to ISO 27001 and NIST CSF 2.0, the PDPL obligations, the NCA control families, and readiness reports for assessments saved by the web app. Summaries and mappings are this project\'s own work; cite the official page returned with each control.',
+        instructions: 'Read-only tools for Saudi Arabia\'s NCA Essential Cybersecurity Controls (ECC-2:2024): domains, subdomains and controls with their summaries, a crosswalk to ISO 27001 and NIST CSF 2.0, the PDPL obligations, the NCA control families, and readiness reports for assessments saved by the web app. The summaries and mappings were written for this register, so cite the official page returned with each control.',
       });
       return;
     }

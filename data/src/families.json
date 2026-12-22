@@ -7,9 +7,9 @@
       "abbr": "ECC",
       "baseline": true,
       "who_en": "Every national entity, its subsidiaries, and private entities that own, operate or host critical national infrastructure.",
-      "who_ar": "كل جهة وطنية وشركاتها التابعة والجهات الخاصة التي تملك بنية تحتية وطنية حساسة أو تشغّلها أو تستضيفها.",
-      "note_en": "The baseline. This register covers it in full.",
-      "note_ar": "الأساس وهذا السجل يغطيه بالكامل."
+      "who_ar": "كل جهة وطنية وشركاتها التابعة، والجهات الخاصة التي تملك بنية تحتية وطنية حساسة أو تشغلها أو تستضيفها.",
+      "note_en": "The minimum for all of them. This register holds it in full.",
+      "note_ar": "هي الحد الأدنى للجميع، وهذا السجل يشملها كاملة."
     },
     {
       "id": "cscc",
@@ -18,9 +18,9 @@
       "abbr": "CSCC",
       "baseline": false,
       "who_en": "Entities that own or operate critical systems, on top of the ECC.",
-      "who_ar": "الجهات التي تملك أنظمة حساسة أو تشغّلها إضافةً إلى الضوابط الأساسية.",
-      "note_en": "Extends the ECC for critical systems.",
-      "note_ar": "يوسّع الضوابط الأساسية للأنظمة الحساسة."
+      "who_ar": "الجهات التي تملك أنظمة حساسة أو تشغلها، إضافة إلى الضوابط الأساسية.",
+      "note_en": "Adds to the ECC what critical systems need.",
+      "note_ar": "تزيد على الضوابط الأساسية ما تحتاج إليه الأنظمة الحساسة."
     },
     {
       "id": "otcc",
@@ -29,9 +29,9 @@
       "abbr": "OTCC",
       "baseline": false,
       "who_en": "Entities that run operational technology and industrial control systems.",
-      "who_ar": "الجهات التي تشغّل أنظمة تقنية تشغيلية وأنظمة تحكم صناعي.",
-      "note_en": "The OT controls, split out of the ECC. The Dir' cyber range is built on these.",
-      "note_ar": "ضوابط الأنظمة التشغيلية المفصولة عن الضوابط الأساسية وعليها بُني ميدان درع السيبراني."
+      "who_ar": "الجهات التي تشغل أنظمة تقنية تشغيلية وأنظمة تحكم صناعي.",
+      "note_en": "The OT controls, split out of the ECC. The Dir' cyber range is built on them.",
+      "note_ar": "ضوابط الأنظمة التشغيلية التي فصلت عن الضوابط الأساسية، وعليها بني ميدان درع السيبراني."
     },
     {
       "id": "ccc",
@@ -42,7 +42,7 @@
       "who_en": "Cloud service providers and the entities that use them.",
       "who_ar": "مزودو خدمات الحوسبة السحابية والجهات التي تستخدمها.",
       "note_en": "Applies when you provide or consume cloud services.",
-      "note_ar": "ينطبق عند تقديم خدمات الحوسبة السحابية أو استخدامها."
+      "note_ar": "تنطبق على من يقدم خدمات الحوسبة السحابية ومن يستخدمها."
     },
     {
       "id": "dcc",
@@ -51,20 +51,20 @@
       "abbr": "DCC",
       "baseline": false,
       "who_en": "Entities that handle data across its lifecycle, especially classified data.",
-      "who_ar": "الجهات التي تتعامل مع البيانات طوال دورة حياتها وخاصة البيانات المصنّفة.",
-      "note_en": "Focuses on protecting data itself.",
-      "note_ar": "يركّز على حماية البيانات نفسها."
+      "who_ar": "الجهات التي تتعامل مع البيانات في أي مرحلة من دورة حياتها، وخاصة البيانات المصنفة.",
+      "note_en": "About protecting the data itself.",
+      "note_ar": "موضوعها حماية البيانات نفسها."
     },
     {
       "id": "tcc",
       "en": "Telework Cybersecurity Controls",
-      "ar": "ضوابط الأمن السيبراني للعمل عن بُعد",
+      "ar": "ضوابط الأمن السيبراني للعمل عن بعد",
       "abbr": "TCC",
       "baseline": false,
       "who_en": "Entities that support remote and telework arrangements.",
-      "who_ar": "الجهات التي تتيح ترتيبات العمل عن بُعد.",
+      "who_ar": "الجهات التي يعمل فيها الموظفون عن بعد.",
       "note_en": "Applies where staff work remotely.",
-      "note_ar": "ينطبق حيث يعمل الموظفون عن بُعد."
+      "note_ar": "تنطبق حيثما وجد العمل عن بعد."
     }
   ]
 }

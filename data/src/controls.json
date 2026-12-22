@@ -4,28 +4,28 @@
    "id": "1-1-1",
    "subdomain": "1-1",
    "summary_en": "Define, document and approve the cybersecurity strategy, backed by the authorized official and aligned with legal and regulatory requirements.",
-   "summary_ar": "تحديد استراتيجية الأمن السيبراني وتوثيقها واعتمادها بدعم الرئيس المخوّل بما يتوافق مع المتطلبات التشريعية والتنظيمية.",
+   "summary_ar": "تحديد استراتيجية الأمن السيبراني وتوثيقها واعتمادها بدعم من صاحب الصلاحية، بما يتوافق مع المتطلبات التشريعية والتنظيمية.",
    "page": 16
   },
   {
    "id": "1-1-2",
    "subdomain": "1-1",
    "summary_en": "Execute an action plan that puts the cybersecurity strategy into effect.",
-   "summary_ar": "تنفيذ خطة عمل تضع استراتيجية الأمن السيبراني موضع التطبيق.",
+   "summary_ar": "تنفيذ خطة عمل لتطبيق استراتيجية الأمن السيبراني.",
    "page": 16
   },
   {
    "id": "1-1-3",
    "subdomain": "1-1",
    "summary_en": "Review the strategy at planned intervals or when legal and regulatory requirements change.",
-   "summary_ar": "مراجعة الاستراتيجية على فترات مخططة أو عند تغير المتطلبات التشريعية والتنظيمية.",
+   "summary_ar": "مراجعة الاستراتيجية في مواعيد مخطط لها أو عند تغير المتطلبات التشريعية والتنظيمية.",
    "page": 16
   },
   {
    "id": "1-2-1",
    "subdomain": "1-2",
    "summary_en": "Establish a cybersecurity department that is independent of IT and reports at a suitably high level without conflict of interest.",
-   "summary_ar": "إنشاء إدارة للأمن السيبراني مستقلة عن تقنية المعلومات ترفع تقاريرها لمستوى مناسب دون تعارض في المصالح.",
+   "summary_ar": "إنشاء إدارة للأمن السيبراني مستقلة عن تقنية المعلومات، ترفع تقاريرها إلى مستوى مناسب دون تعارض في المصالح.",
    "page": 16
   },
   {
@@ -39,7 +39,7 @@
    "id": "1-2-3",
    "subdomain": "1-2",
    "summary_en": "Form a cybersecurity supervisory committee with defined members, duties and governance.",
-   "summary_ar": "تشكيل لجنة إشرافية للأمن السيبراني بأعضاء ومهام وحوكمة محددة.",
+   "summary_ar": "تشكيل لجنة إشرافية للأمن السيبراني، يحدد أعضاؤها ومهامها وحوكمتها.",
    "page": 16
   },
   {
@@ -53,21 +53,21 @@
    "id": "1-3-2",
    "subdomain": "1-3",
    "summary_en": "Make sure the policies and procedures are actually implemented across the entity.",
-   "summary_ar": "التأكد من تطبيق السياسات والإجراءات فعليًا في جميع أنحاء الجهة.",
+   "summary_ar": "التأكد من تطبيق السياسات والإجراءات فعلا في الجهة كلها.",
    "page": 17
   },
   {
    "id": "1-3-3",
    "subdomain": "1-3",
    "summary_en": "Back the policies with technical security standards for systems and technologies such as firewalls, databases and operating systems.",
-   "summary_ar": "دعم السياسات بمعايير أمنية تقنية للأنظمة والتقنيات مثل جدران الحماية وقواعد البيانات وأنظمة التشغيل.",
+   "summary_ar": "دعم السياسات بمعايير أمنية تقنية لجدران الحماية وقواعد البيانات وأنظمة التشغيل وغيرها من الأنظمة والتقنيات.",
    "page": 17
   },
   {
    "id": "1-3-4",
    "subdomain": "1-3",
    "summary_en": "Review and update the policies and procedures at planned intervals or on relevant change, and document and approve the changes.",
-   "summary_ar": "مراجعة السياسات والإجراءات وتحديثها على فترات مخططة أو عند التغيير مع توثيق التغييرات واعتمادها.",
+   "summary_ar": "مراجعة السياسات والإجراءات وتحديثها في مواعيد مخطط لها أو عند التغيير، مع توثيق التغييرات واعتمادها.",
    "page": 17
   },
   {
@@ -81,7 +81,7 @@
    "id": "1-4-2",
    "subdomain": "1-4",
    "summary_en": "Review and update cybersecurity roles and responsibilities at planned intervals or on relevant change.",
-   "summary_ar": "مراجعة أدوار الأمن السيبراني ومسؤولياته وتحديثها على فترات مخططة أو عند التغيير.",
+   "summary_ar": "مراجعة أدوار الأمن السيبراني ومسؤولياته وتحديثها في مواعيد مخطط لها أو عند التغيير.",
    "page": 17
   },
   {
@@ -95,35 +95,35 @@
    "id": "1-5-2",
    "subdomain": "1-5",
    "summary_en": "Implement the cybersecurity risk management methodology in practice.",
-   "summary_ar": "تطبيق منهجية إدارة مخاطر الأمن السيبراني عمليًا.",
+   "summary_ar": "تطبيق منهجية إدارة مخاطر الأمن السيبراني.",
    "page": 18
   },
   {
    "id": "1-5-3",
    "subdomain": "1-5",
    "summary_en": "Assess cybersecurity risk at key points such as early in projects and before major technology changes.",
-   "summary_ar": "تقييم مخاطر الأمن السيبراني عند النقاط المهمة مثل بداية المشاريع وقبل التغييرات التقنية الكبيرة.",
+   "summary_ar": "تقييم مخاطر الأمن السيبراني في المراحل المهمة، ومنها بداية المشاريع وما قبل التغييرات التقنية الكبيرة.",
    "page": 18
   },
   {
    "id": "1-5-4",
    "subdomain": "1-5",
    "summary_en": "Review the risk management methodology and its implementation at planned intervals or on relevant change.",
-   "summary_ar": "مراجعة منهجية إدارة المخاطر وتطبيقها على فترات مخططة أو عند التغيير.",
+   "summary_ar": "مراجعة منهجية إدارة المخاطر وتطبيقها في مواعيد مخطط لها أو عند التغيير.",
    "page": 18
   },
   {
    "id": "1-6-1",
    "subdomain": "1-6",
    "summary_en": "Include cybersecurity in project and change management so related risks are identified and managed.",
-   "summary_ar": "تضمين الأمن السيبراني في إدارة المشاريع والتغيير لتحديد المخاطر المرتبطة وإدارتها.",
+   "summary_ar": "إدخال الأمن السيبراني في إدارة المشاريع والتغيير، حتى تحدد المخاطر المرتبطة بها وتدار.",
    "page": 18
   },
   {
    "id": "1-6-2",
    "subdomain": "1-6",
    "summary_en": "Cover cybersecurity in software and application development, including vulnerability assessment and secure review.",
-   "summary_ar": "تغطية الأمن السيبراني في تطوير البرمجيات والتطبيقات بما في ذلك تقييم الثغرات والمراجعة الآمنة.",
+   "summary_ar": "إدخال الأمن السيبراني في تطوير البرمجيات والتطبيقات، ومنه تقييم الثغرات والمراجعة الآمنة.",
    "page": 19
   },
   {
@@ -137,42 +137,42 @@
    "id": "1-6-4",
    "subdomain": "1-6",
    "summary_en": "Review the project management cybersecurity requirements periodically.",
-   "summary_ar": "مراجعة متطلبات الأمن السيبراني في إدارة المشاريع دوريًا.",
+   "summary_ar": "مراجعة متطلبات الأمن السيبراني في إدارة المشاريع دوريا.",
    "page": 19
   },
   {
    "id": "1-7-1",
    "subdomain": "1-7",
    "summary_en": "Identify and comply with cybersecurity obligations from nationally approved international agreements and commitments.",
-   "summary_ar": "تحديد التزامات الأمن السيبراني الواردة في الاتفاقيات والالتزامات الدولية المعتمدة وطنيًا والالتزام بها.",
+   "summary_ar": "تحديد ما في الاتفاقيات والالتزامات الدولية المعتمدة وطنيا من متطلبات الأمن السيبراني والالتزام بها.",
    "page": 19
   },
   {
    "id": "1-8-1",
    "subdomain": "1-8",
    "summary_en": "Periodically review how the entity implements its cybersecurity controls.",
-   "summary_ar": "المراجعة الدورية لتطبيق الجهة لضوابط الأمن السيبراني.",
+   "summary_ar": "المراجعة الدورية لتطبيق ضوابط الأمن السيبراني في الجهة.",
    "page": 19
   },
   {
    "id": "1-8-2",
    "subdomain": "1-8",
    "summary_en": "Audit and review cybersecurity independently, keeping the reviewer free of conflict of interest.",
-   "summary_ar": "تدقيق الأمن السيبراني ومراجعته باستقلالية مع خلو المدقق من تعارض المصالح.",
+   "summary_ar": "مراجعة الأمن السيبراني وتدقيقه من جهة مستقلة ليس لها تعارض في المصالح.",
    "page": 20
   },
   {
    "id": "1-8-3",
    "subdomain": "1-8",
    "summary_en": "Document audit results with scope, findings, recommendations and corrective actions, and report them to the authorized official.",
-   "summary_ar": "توثيق نتائج التدقيق مع النطاق والملاحظات والتوصيات والإجراءات التصحيحية ورفعها للرئيس المخوّل.",
+   "summary_ar": "توثيق نتائج التدقيق بنطاقها وملاحظاتها وتوصياتها وإجراءاتها التصحيحية، ورفعها إلى صاحب الصلاحية.",
    "page": 20
   },
   {
    "id": "1-9-1",
    "subdomain": "1-9",
    "summary_en": "Define and approve personnel cybersecurity requirements for before, during and after employment.",
-   "summary_ar": "تحديد متطلبات الأمن السيبراني للعاملين واعتمادها قبل التوظيف وأثناءه وبعد انتهائه.",
+   "summary_ar": "تحديد متطلبات الأمن السيبراني للعاملين قبل التوظيف وأثناءه وبعد انتهائه، واعتمادها.",
    "page": 20
   },
   {
@@ -186,14 +186,14 @@
    "id": "1-9-3",
    "subdomain": "1-9",
    "summary_en": "Screen candidates and include confidentiality and non-disclosure clauses in their contracts.",
-   "summary_ar": "فحص المرشحين وتضمين بنود السرية وعدم الإفشاء في عقودهم.",
+   "summary_ar": "إجراء المسح الأمني للمرشحين، وإدراج بنود السرية وعدم الإفشاء في عقودهم.",
    "page": 20
   },
   {
    "id": "1-9-4",
    "subdomain": "1-9",
    "summary_en": "Cover cybersecurity at onboarding and during employment, including awareness.",
-   "summary_ar": "تغطية الأمن السيبراني عند الالتحاق وأثناء الخدمة بما في ذلك التوعية.",
+   "summary_ar": "شمول الأمن السيبراني مرحلة الالتحاق ومدة الخدمة، ومنه التوعية.",
    "page": 20
   },
   {
@@ -207,42 +207,42 @@
    "id": "1-9-6",
    "subdomain": "1-9",
    "summary_en": "Review the personnel cybersecurity requirements periodically.",
-   "summary_ar": "مراجعة متطلبات الأمن السيبراني للعاملين دوريًا.",
+   "summary_ar": "مراجعة متطلبات الأمن السيبراني للعاملين دوريا.",
    "page": 20
   },
   {
    "id": "1-10-1",
    "subdomain": "1-10",
    "summary_en": "Build an awareness program that grows a positive cybersecurity culture and covers threats and risks.",
-   "summary_ar": "بناء برنامج توعية ينمّي ثقافة إيجابية للأمن السيبراني ويغطي التهديدات والمخاطر.",
+   "summary_ar": "إعداد برنامج توعية ينمي ثقافة إيجابية للأمن السيبراني، ويشمل التهديدات والمخاطر.",
    "page": 21
   },
   {
    "id": "1-10-2",
    "subdomain": "1-10",
    "summary_en": "Deliver the awareness program across the entity through varied channels.",
-   "summary_ar": "تنفيذ برنامج التوعية في الجهة عبر قنوات متنوعة.",
+   "summary_ar": "تنفيذ برنامج التوعية في الجهة كلها بقنوات متنوعة.",
    "page": 21
   },
   {
    "id": "1-10-3",
    "subdomain": "1-10",
    "summary_en": "Cover essential topics such as secure email use and secure handling of devices and storage media.",
-   "summary_ar": "تغطية موضوعات أساسية مثل الاستخدام الآمن للبريد والتعامل الآمن مع الأجهزة ووسائط التخزين.",
+   "summary_ar": "تشمل التوعية في حدها الأدنى الاستخدام الآمن للبريد والتعامل الآمن مع الأجهزة ووسائط التخزين.",
    "page": 21
   },
   {
    "id": "1-10-4",
    "subdomain": "1-10",
    "summary_en": "Give role-specific training to cybersecurity staff and to people in technical and sensitive roles.",
-   "summary_ar": "تقديم تدريب متخصص لكوادر الأمن السيبراني وللعاملين في الأدوار التقنية والحساسة.",
+   "summary_ar": "تقديم تدريب متخصص للعاملين في الأمن السيبراني ولأصحاب الوظائف التقنية والحساسة.",
    "page": 21
   },
   {
    "id": "1-10-5",
    "subdomain": "1-10",
    "summary_en": "Review the awareness and training program periodically.",
-   "summary_ar": "مراجعة برنامج التوعية والتدريب دوريًا.",
+   "summary_ar": "مراجعة برنامج التوعية والتدريب دوريا.",
    "page": 21
   },
   {
@@ -284,7 +284,7 @@
    "id": "2-1-6",
    "subdomain": "2-1",
    "summary_en": "Review the asset management requirements periodically.",
-   "summary_ar": "مراجعة متطلبات إدارة الأصول دوريًا.",
+   "summary_ar": "مراجعة متطلبات إدارة الأصول دوريا.",
    "page": 22
   },
   {
@@ -305,14 +305,14 @@
    "id": "2-2-3",
    "subdomain": "2-2",
    "summary_en": "Cover essentials such as multifactor authentication, least privilege and periodic review of access rights.",
-   "summary_ar": "تغطية أساسيات مثل التحقق متعدد العناصر ومبدأ الحد الأدنى من الصلاحيات والمراجعة الدورية لحقوق الوصول.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى التحقق متعدد العناصر ومبدأ الحد الأدنى من الصلاحيات والمراجعة الدورية لحقوق الوصول.",
    "page": 22
   },
   {
    "id": "2-2-4",
    "subdomain": "2-2",
    "summary_en": "Review the identity and access management requirements periodically.",
-   "summary_ar": "مراجعة متطلبات إدارة الهويات والصلاحيات دوريًا.",
+   "summary_ar": "مراجعة متطلبات إدارة الهويات والصلاحيات دوريا.",
    "page": 23
   },
   {
@@ -333,14 +333,14 @@
    "id": "2-3-3",
    "subdomain": "2-3",
    "summary_en": "Cover essentials such as advanced malware protection on workstations and servers, patching and secure hardening.",
-   "summary_ar": "تغطية أساسيات مثل الحماية المتقدمة من البرمجيات الخبيثة على محطات العمل والخوادم والتحديثات والتحصين الآمن.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى الحماية المتقدمة من البرمجيات الخبيثة على محطات العمل والخوادم والتحديثات والتحصين.",
    "page": 23
   },
   {
    "id": "2-3-4",
    "subdomain": "2-3",
    "summary_en": "Review the systems and processing facilities protection requirements periodically.",
-   "summary_ar": "مراجعة متطلبات حماية الأنظمة ومرافق المعالجة دوريًا.",
+   "summary_ar": "مراجعة متطلبات حماية الأنظمة ومرافق المعالجة دوريا.",
    "page": 23
   },
   {
@@ -361,14 +361,14 @@
    "id": "2-4-3",
    "subdomain": "2-4",
    "summary_en": "Cover essentials such as filtering phishing and spam, advanced protection, multifactor access and email authentication.",
-   "summary_ar": "تغطية أساسيات مثل ترشيح رسائل التصيد والرسائل غير المرغوبة والحماية المتقدمة والتحقق متعدد العناصر للوصول والمصادقة على البريد.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى ترشيح رسائل التصيد والرسائل غير المرغوبة والحماية المتقدمة والتحقق متعدد العناصر عند الدخول ومصادقة البريد.",
    "page": 24
   },
   {
    "id": "2-4-4",
    "subdomain": "2-4",
    "summary_en": "Review the email protection requirements periodically.",
-   "summary_ar": "مراجعة متطلبات حماية البريد الإلكتروني دوريًا.",
+   "summary_ar": "مراجعة متطلبات حماية البريد الإلكتروني دوريا.",
    "page": 24
   },
   {
@@ -389,14 +389,14 @@
    "id": "2-5-3",
    "subdomain": "2-5",
    "summary_en": "Cover essentials such as network segmentation, boundary protection and filtering, and secure management of network devices.",
-   "summary_ar": "تغطية أساسيات مثل تجزئة الشبكة وحماية الحدود وترشيحها والإدارة الآمنة لأجهزة الشبكة.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى تجزئة الشبكة وحماية حدودها وترشيح ما يمر بها والإدارة الآمنة لأجهزتها.",
    "page": 24
   },
   {
    "id": "2-5-4",
    "subdomain": "2-5",
    "summary_en": "Review the network security requirements periodically.",
-   "summary_ar": "مراجعة متطلبات أمن الشبكات دوريًا.",
+   "summary_ar": "مراجعة متطلبات أمن الشبكات دوريا.",
    "page": 25
   },
   {
@@ -417,14 +417,14 @@
    "id": "2-6-3",
    "subdomain": "2-6",
    "summary_en": "Cover essentials such as separating work data, encryption and secure wipe on loss or end of use.",
-   "summary_ar": "تغطية أساسيات مثل فصل بيانات العمل والتشفير والمسح الآمن عند الفقد أو انتهاء الاستخدام.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى فصل بيانات العمل والتشفير والمسح الآمن عند الفقد أو انتهاء الاستخدام.",
    "page": 25
   },
   {
    "id": "2-6-4",
    "subdomain": "2-6",
    "summary_en": "Review the mobile and personal device requirements periodically.",
-   "summary_ar": "مراجعة متطلبات أمن الأجهزة المحمولة والأجهزة الشخصية دوريًا.",
+   "summary_ar": "مراجعة متطلبات أمن الأجهزة المحمولة والأجهزة الشخصية دوريا.",
    "page": 26
   },
   {
@@ -445,7 +445,7 @@
    "id": "2-7-3",
    "subdomain": "2-7",
    "summary_en": "Review the data and information protection requirements periodically.",
-   "summary_ar": "مراجعة متطلبات حماية البيانات والمعلومات دوريًا.",
+   "summary_ar": "مراجعة متطلبات حماية البيانات والمعلومات دوريا.",
    "page": 26
   },
   {
@@ -466,14 +466,14 @@
    "id": "2-8-3",
    "subdomain": "2-8",
    "summary_en": "Apply the cryptographic level suited to sensitivity and manage keys safely across their lifecycle.",
-   "summary_ar": "تطبيق مستوى التشفير المناسب للحساسية وإدارة المفاتيح بأمان طوال دورة حياتها.",
+   "summary_ar": "تطبيق مستوى التشفير المناسب لحساسية البيانات، وإدارة المفاتيح بأمان طوال دورة حياتها.",
    "page": 26
   },
   {
    "id": "2-8-4",
    "subdomain": "2-8",
    "summary_en": "Review the cryptography requirements periodically.",
-   "summary_ar": "مراجعة متطلبات التشفير دوريًا.",
+   "summary_ar": "مراجعة متطلبات التشفير دوريا.",
    "page": 27
   },
   {
@@ -494,14 +494,14 @@
    "id": "2-9-3",
    "subdomain": "2-9",
    "summary_en": "Cover essentials such as backing up critical assets, secure storage and periodic recovery testing.",
-   "summary_ar": "تغطية أساسيات مثل نسخ الأصول الحرجة احتياطيًا والتخزين الآمن واختبار الاسترجاع دوريًا.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى النسخ الاحتياطي للأصول الحرجة والتخزين الآمن واختبار الاسترجاع دوريا.",
    "page": 27
   },
   {
    "id": "2-9-4",
    "subdomain": "2-9",
    "summary_en": "Review the backup and recovery requirements periodically.",
-   "summary_ar": "مراجعة متطلبات النسخ الاحتياطي والاسترجاع دوريًا.",
+   "summary_ar": "مراجعة متطلبات النسخ الاحتياطي والاسترجاع دوريا.",
    "page": 27
   },
   {
@@ -522,14 +522,14 @@
    "id": "2-10-3",
    "subdomain": "2-10",
    "summary_en": "Cover essentials such as periodic vulnerability assessment, prompt remediation and patch management.",
-   "summary_ar": "تغطية أساسيات مثل التقييم الدوري للثغرات والمعالجة السريعة وإدارة التحديثات.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى التقييم الدوري للثغرات ومعالجتها سريعا وإدارة التحديثات.",
    "page": 28
   },
   {
    "id": "2-10-4",
    "subdomain": "2-10",
    "summary_en": "Review the vulnerability management requirements periodically.",
-   "summary_ar": "مراجعة متطلبات إدارة الثغرات دوريًا.",
+   "summary_ar": "مراجعة متطلبات إدارة الثغرات دوريا.",
    "page": 28
   },
   {
@@ -550,14 +550,14 @@
    "id": "2-11-3",
    "subdomain": "2-11",
    "summary_en": "Cover essentials such as testing all externally exposed services and testing on a periodic basis.",
-   "summary_ar": "تغطية أساسيات مثل اختبار جميع الخدمات المتاحة خارجيًا والاختبار على أساس دوري.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى اختبار الخدمات المتاحة من الخارج كلها والاختبار الدوري.",
    "page": 28
   },
   {
    "id": "2-11-4",
    "subdomain": "2-11",
    "summary_en": "Review the penetration testing requirements periodically.",
-   "summary_ar": "مراجعة متطلبات اختبار الاختراق دوريًا.",
+   "summary_ar": "مراجعة متطلبات اختبار الاختراق دوريا.",
    "page": 28
   },
   {
@@ -578,14 +578,14 @@
    "id": "2-12-3",
    "subdomain": "2-12",
    "summary_en": "Cover essentials such as logging for critical assets, protecting the logs and continuous monitoring.",
-   "summary_ar": "تغطية أساسيات مثل تفعيل السجلات للأصول الحرجة وحماية السجلات والمراقبة المستمرة.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى تفعيل السجلات للأصول الحرجة وحماية السجلات والمراقبة المستمرة.",
    "page": 29
   },
   {
    "id": "2-12-4",
    "subdomain": "2-12",
    "summary_en": "Review the event logging and monitoring requirements periodically.",
-   "summary_ar": "مراجعة متطلبات سجلات الأحداث والمراقبة دوريًا.",
+   "summary_ar": "مراجعة متطلبات سجلات الأحداث والمراقبة دوريا.",
    "page": 29
   },
   {
@@ -606,21 +606,21 @@
    "id": "2-13-3",
    "subdomain": "2-13",
    "summary_en": "Cover essentials such as incident response and escalation plans and use of threat intelligence.",
-   "summary_ar": "تغطية أساسيات مثل خطط الاستجابة للحوادث والتصعيد والاستفادة من معلومات التهديدات.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى خطط الاستجابة للحوادث والتصعيد والاستفادة من معلومات التهديدات.",
    "page": 30
   },
   {
    "id": "2-13-4",
    "subdomain": "2-13",
    "summary_en": "Review the incident and threat management requirements periodically.",
-   "summary_ar": "مراجعة متطلبات إدارة الحوادث والتهديدات دوريًا.",
+   "summary_ar": "مراجعة متطلبات إدارة الحوادث والتهديدات دوريا.",
    "page": 30
   },
   {
    "id": "2-14-1",
    "subdomain": "2-14",
    "summary_en": "Define, document and approve physical security requirements against unauthorized access, loss, theft and damage.",
-   "summary_ar": "تحديد متطلبات الأمن المادي ضد الوصول غير المصرح به والفقد والسرقة والتلف وتوثيقها واعتمادها.",
+   "summary_ar": "تحديد متطلبات الأمن المادي وتوثيقها واعتمادها، للحماية من الوصول غير المصرح به والفقد والسرقة والتلف.",
    "page": 30
   },
   {
@@ -634,14 +634,14 @@
    "id": "2-14-3",
    "subdomain": "2-14",
    "summary_en": "Cover essentials such as controlling access to critical areas and monitoring and logging entry.",
-   "summary_ar": "تغطية أساسيات مثل التحكم في الوصول إلى المناطق الحرجة ومراقبة الدخول وتسجيله.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى التحكم في الوصول إلى المناطق الحرجة ومراقبة الدخول إليها وتسجيله.",
    "page": 30
   },
   {
    "id": "2-14-4",
    "subdomain": "2-14",
    "summary_en": "Review the physical security requirements periodically.",
-   "summary_ar": "مراجعة متطلبات الأمن المادي دوريًا.",
+   "summary_ar": "مراجعة متطلبات الأمن المادي دوريا.",
    "page": 30
   },
   {
@@ -662,14 +662,14 @@
    "id": "2-15-3",
    "subdomain": "2-15",
    "summary_en": "Cover essentials such as a web application firewall, secure development and multi-tier protection.",
-   "summary_ar": "تغطية أساسيات مثل جدار حماية تطبيقات الويب والتطوير الآمن والحماية متعددة الطبقات.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار حماية تطبيقات الويب والتطوير الآمن والحماية متعددة الطبقات.",
    "page": 31
   },
   {
    "id": "2-15-4",
    "subdomain": "2-15",
    "summary_en": "Review the web application protection requirements periodically.",
-   "summary_ar": "مراجعة متطلبات حماية تطبيقات الويب دوريًا.",
+   "summary_ar": "مراجعة متطلبات حماية تطبيقات الويب دوريا.",
    "page": 31
   },
   {
@@ -690,42 +690,42 @@
    "id": "3-1-3",
    "subdomain": "3-1",
    "summary_en": "Cover essentials such as keeping cybersecurity systems and procedures running, incident response continuity and disaster recovery plans.",
-   "summary_ar": "تغطية أساسيات مثل استمرار عمل أنظمة الأمن السيبراني وإجراءاته واستمرارية الاستجابة للحوادث وخطط التعافي من الكوارث.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى استمرار أنظمة الأمن السيبراني وإجراءاته واستمرار الاستجابة للحوادث وخطط التعافي من الكوارث.",
    "page": 32
   },
   {
    "id": "3-1-4",
    "subdomain": "3-1",
    "summary_en": "Review the business continuity cybersecurity requirements periodically.",
-   "summary_ar": "مراجعة متطلبات الأمن السيبراني في إدارة استمرارية الأعمال دوريًا.",
+   "summary_ar": "مراجعة متطلبات الأمن السيبراني في إدارة استمرارية الأعمال دوريا.",
    "page": 32
   },
   {
    "id": "4-1-1",
    "subdomain": "4-1",
    "summary_en": "Define, document and approve third-party cybersecurity requirements, including contracts and service level agreements.",
-   "summary_ar": "تحديد متطلبات الأمن السيبراني للأطراف الخارجية وتوثيقها واعتمادها بما في ذلك العقود واتفاقيات مستوى الخدمة.",
+   "summary_ar": "تحديد متطلبات الأمن السيبراني للأطراف الخارجية وتوثيقها واعتمادها، ومنها ما يرد في العقود واتفاقيات مستوى الخدمة.",
    "page": 33
   },
   {
    "id": "4-1-2",
    "subdomain": "4-1",
    "summary_en": "Cover contract essentials such as non-disclosure clauses and secure removal of the entity's data at the end of service.",
-   "summary_ar": "تغطية أساسيات العقود مثل بنود عدم الإفشاء والإزالة الآمنة لبيانات الجهة عند انتهاء الخدمة.",
+   "summary_ar": "تشمل العقود في حدها الأدنى بنود عدم الإفشاء والإزالة الآمنة لبيانات الجهة عند انتهاء الخدمة.",
    "page": 33
   },
   {
    "id": "4-1-3",
    "subdomain": "4-1",
    "summary_en": "Assess third-party cybersecurity risk and ensure mitigating controls before signing, with extra care for outsourcing and managed services.",
-   "summary_ar": "تقييم مخاطر الأمن السيبراني للأطراف الخارجية وضمان وجود ضوابط للمعالجة قبل التوقيع مع عناية إضافية للإسناد والخدمات المدارة.",
+   "summary_ar": "تقييم مخاطر الأمن السيبراني للأطراف الخارجية والتأكد من ضوابط معالجتها قبل التوقيع، مع عناية أشد بالإسناد والخدمات المدارة.",
    "page": 33
   },
   {
    "id": "4-1-4",
    "subdomain": "4-1",
    "summary_en": "Review the third-party cybersecurity requirements periodically.",
-   "summary_ar": "مراجعة متطلبات الأمن السيبراني للأطراف الخارجية دوريًا.",
+   "summary_ar": "مراجعة متطلبات الأمن السيبراني للأطراف الخارجية دوريا.",
    "page": 33
   },
   {
@@ -746,14 +746,14 @@
    "id": "4-2-3",
    "subdomain": "4-2",
    "summary_en": "Cover essentials such as protecting and locating the entity's data with the provider and separating the entity's environment.",
-   "summary_ar": "تغطية أساسيات مثل حماية بيانات الجهة وموقعها لدى مزود الخدمة وفصل بيئة الجهة.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى حماية بيانات الجهة لدى مزود الخدمة وتحديد موقعها وفصل بيئة الجهة.",
    "page": 34
   },
   {
    "id": "4-2-4",
    "subdomain": "4-2",
    "summary_en": "Review the cloud computing and hosting cybersecurity requirements periodically.",
-   "summary_ar": "مراجعة متطلبات الأمن السيبراني للحوسبة السحابية والاستضافة دوريًا.",
+   "summary_ar": "مراجعة متطلبات الأمن السيبراني للحوسبة السحابية والاستضافة دوريا.",
    "page": 34
   }
  ]

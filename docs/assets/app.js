@@ -116,7 +116,7 @@ function matchesFilter(id) {
     default: return true;
   }
 }
-function pct(v) { return v == null ? '-' : v + '%'; }
+function pct(v) { return v == null ? '' : v + '%'; }
 // The word after a number of controls: Arabic takes the plural from 3 to 10, then the singular.
 function controls(n) {
   if (state.lang !== 'ar') return n === 1 ? 'control' : 'controls';
@@ -136,11 +136,11 @@ function renderSummary() {
     const w = d.readiness == null ? 0 : d.readiness;
     doms += `<div class="dombar"><span class="dn">${esc(d.id)}. ${esc(title)}</span>`
       + `<span class="track"><i data-w="${w}"></i></span>`
-      + `<span class="pv ${d.readiness == null ? 'na' : ''}">${esc(pct(d.readiness))}</span></div>`;
+      + `<span class="pv">${esc(pct(d.readiness))}</span></div>`;
   }
   $('#summary').innerHTML =
     `<div class="summary-top">`
-    + `<div class="overall"><div class="big ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness))}</div>`
+    + `<div class="overall"><div class="big ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness) || t('status.unset'))}</div>`
     + `<span class="lbl">${esc(t('readiness.overall'))}</span>`
     + (bandLbl ? `<span class="band">${esc(bandLbl)}</span>` : '')
     + `<p class="assessed">${esc(t('readiness.assessed', { n: ev.assessedTotal, total: ev.total }))}</p></div>`
@@ -148,8 +148,7 @@ function renderSummary() {
   $$('#summary .track > i').forEach((i) => { i.style.setProperty('width', i.dataset.w + '%'); });
   // mini in tabbar
   const w = o.readiness == null ? 0 : o.readiness;
-  $('#mini').innerHTML = `<span class="mini-bar"><i data-w="${w}"></i></span>`
-    + `<span class="mini-v">${esc(pct(o.readiness))}</span>`
+  $('#mini').innerHTML = (o.readiness == null ? '' : `<span class="mini-bar"><i data-w="${w}"></i></span><span class="mini-v">${esc(pct(o.readiness))}</span>`)
     + `<span class="mini-s">${esc(t('readiness.assessed', { n: ev.assessedTotal, total: ev.total }))}</span>`;
   $$('#mini .mini-bar > i').forEach((i) => { i.style.setProperty('width', i.dataset.w + '%'); });
 }
@@ -215,7 +214,7 @@ function renderRows() {
     }
     if (!domInner) continue;
     const total = (IX.byDomain.get(d.id) || []).length;
-    const meta = domVisible === total ? `${total} ${controls(total)}` : `<span dir="ltr">${domVisible} / ${total}</span>`;
+    const meta = `${domVisible === total ? total : t('count.of', { n: domVisible, total })} ${controls(total)}`;
     out += `<section class="domain" id="dom-${esc(d.id)}"><div class="domain-head"><span class="dcode">${esc(d.id)}</span>`
       + `<h3>${esc(dTitle)}</h3><span class="dmeta">${meta}</span></div>`
       + domInner + `</section>`;
@@ -267,7 +266,7 @@ function renderCrosswalk() {
   const rows = BUNDLE.subdomains.map((s) => {
     const cw = IX.crosswalk.get(s.id) || { iso: [], csf: [] };
     const title = state.lang === 'ar' ? s.title_ar : s.title_en;
-    const refs = (arr) => (arr.length ? arr.map((x) => `<span class="ref">${esc(x)}</span>`).join('') : '-');
+    const refs = (arr) => `<span class="refs">${arr.map((x) => `<span class="ref">${esc(x)}</span>`).join('')}</span>`;
     return `<tr><th scope="row"><span class="scode">${esc(s.id)}</span> ${esc(title)}</th>`
       + `<td data-k="${esc(t('cw.iso'))}">${refs(cw.iso)}</td><td data-k="${esc(t('cw.csf'))}">${refs(cw.csf)}</td></tr>`;
   }).join('');
@@ -292,11 +291,12 @@ function renderReport() {
   let tbody = '';
   for (const d of ev.domains) {
     const title = state.lang === 'ar' ? d.title_ar : d.title_en;
-    tbody += `<tr><td>${esc(d.id)}. ${esc(title)}</td>`
-      + `<td class="num">${esc(pct(d.readiness))}</td>`
-      + `<td>${esc(d.readiness == null ? '-' : t('band.' + d.band))}</td>`
-      + `<td class="num">${d.counts.implemented}</td><td class="num">${d.counts.partial}</td>`
-      + `<td class="num">${d.counts.not_implemented}</td><td class="num">${d.counts.not_applicable}</td></tr>`;
+    const cell = (key, v) => `<td class="num" data-k="${esc(t(key))}">${v}</td>`;
+    tbody += `<tr><th scope="row">${esc(d.id)}. ${esc(title)}</th>`
+      + `<td class="lead">${esc(pct(d.readiness))}</td>`
+      + `<td class="level">${esc(d.readiness == null ? t('status.unset') : t('band.' + d.band))}</td>`
+      + cell('status.implemented', d.counts.implemented) + cell('status.partial', d.counts.partial)
+      + cell('status.notimplemented', d.counts.not_implemented) + cell('status.notapplicable', d.counts.not_applicable) + '</tr>';
   }
   const today = new Date().toLocaleDateString(state.lang === 'ar' ? 'ar-SA-u-ca-gregory-nu-latn' : 'en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
   $('#panel-report').innerHTML =
@@ -306,14 +306,14 @@ function renderReport() {
     + `<button type="button" class="btn" data-act="print">${esc(t('report.print'))}</button>`
     + `<span class="assessed">${esc(t('report.generated', { d: today }))}</span></div>`
     + `<div class="rep-grid">`
-    + `<div class="rep-stat lead"><div class="n ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness))}</div><div class="k">${esc(t('readiness.overall'))}${o.band ? (state.lang === 'ar' ? '، ' : ', ') + esc(bandLbl) : ''}</div></div>`
+    + `<div class="rep-stat lead"><div class="n ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness) || t('status.unset'))}</div><div class="k">${esc(t('readiness.overall'))}${o.band ? (state.lang === 'ar' ? '، ' : ', ') + esc(bandLbl) : ''}</div></div>`
     + stat(c.implemented, 'met', 'status.implemented')
     + stat(c.partial, 'partial', 'status.partial')
     + stat(c.not_implemented, 'gap', 'status.notimplemented')
     + stat(c.not_applicable, 'na', 'status.notapplicable')
     + stat(c.unset, '', 'status.unset')
     + `</div>`
-    + `<table class="rep-table"><thead><tr><th>${esc(t('readiness.byDomain'))}</th><th class="num">${esc(t('readiness.title'))}</th><th>${esc(t('col.band'))}</th>`
+    + `<table class="rep-table"><thead><tr><th scope="col">${esc(t('readiness.byDomain'))}</th><th>${esc(t('readiness.title'))}</th><th>${esc(t('col.band'))}</th>`
     + `<th class="num">${esc(t('status.implemented'))}</th><th class="num">${esc(t('status.partial'))}</th>`
     + `<th class="num">${esc(t('status.notimplemented'))}</th><th class="num">${esc(t('status.notapplicable'))}</th></tr></thead>`
     + `<tbody>${tbody}</tbody></table></div>`;
@@ -325,15 +325,15 @@ function renderAbout() {
   const srcRows = BUNDLE.sources.sources.map((s) =>
     `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(state.lang === 'ar' ? s.ar : s.en)}</a></li>`).join('');
   $('#panel-about').innerHTML =
-    `<div class="about"><h2>${esc(t('about.title'))}</h2>`
+    `<div class="about"><h2>${esc(t('about.title'))}</h2><div>`
     + `<p>${esc(t('about.what'))}</p>`
     + `<p>${esc(t('about.how'))}</p>`
     + `<p class="disc">${esc(t('about.disclaimer'))}</p>`
     + `<h3>${esc(t('about.nameTitle'))}</h3><p>${esc(t('about.name'))}</p>`
-    + `<h3>${esc(t('about.sourceTitle'))}</h3><p>${esc(t('about.source'))}</p>`
+    + `</div><div><h3>${esc(t('about.sourceTitle'))}</h3><p>${esc(t('about.source'))}</p>`
     + `<h3>${esc(t('about.sources'))}</h3><ul>${srcRows}</ul>`
     + `<h3>${esc(t('about.code'))}</h3><p><a href="https://github.com/${esc(p.owner)}/${esc(p.repo)}" target="_blank" rel="noopener">github.com/${esc(p.owner)}/${esc(p.repo)}</a></p>`
-    + `<p>${esc(t('about.mcp'))}</p></div>`;
+    + `<p>${esc(t('about.mcp'))}</p></div></div>`;
 }
 
 /* ---------- tab switching ---------- */
@@ -366,7 +366,7 @@ function showDisclaimer() {
   const dir = state.lang === 'ar' ? 'rtl' : 'ltr';
   wrap.innerHTML =
     `<div class="modal" role="dialog" aria-modal="true" aria-labelledby="dt" dir="${dir}" lang="${state.lang}">`
-    + `<div class="modal-crown"></div><div class="modal-body">`
+    + `<div class="modal-body">`
     + `<h2 id="dt">${esc(t('popup.title'))}</h2>`
     + `<p>${esc(t('popup.body1'))}</p><p>${esc(t('popup.body2'))}</p>`
     + `<div class="modal-actions"><button type="button" class="modal-ack" data-act="ack">${esc(t('popup.ack'))}</button></div>`

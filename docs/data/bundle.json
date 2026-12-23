@@ -14,7 +14,7 @@
   "framework_id": "ecc",
   "framework_version": "ECC-2:2024"
  },
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "counts": {
   "domains": 4,
   "subdomains": 28,
@@ -57,7 +57,7 @@
    "domain": "1",
    "title_en": "Cybersecurity Management",
    "title_ar": "إدارة الأمن السيبراني",
-   "objective_en": "Make sure the authorized official supports running and managing the entity's cybersecurity programs.",
+   "objective_en": "Make sure the authorised official supports running and managing the entity's cybersecurity programmes.",
    "objective_ar": "التأكد من دعم صاحب الصلاحية لتنفيذ برامج الأمن السيبراني في الجهة وإدارتها.",
    "page": 16
   },
@@ -65,7 +65,7 @@
    "id": "1-3",
    "domain": "1",
    "title_en": "Cybersecurity Policies and Procedures",
-   "title_ar": "سياسات الأمن السيبراني وإجراءاته",
+   "title_ar": "سياسات وإجراءات الأمن السيبراني",
    "objective_en": "Document the cybersecurity requirements and communicate them so the entity can comply.",
    "objective_ar": "توثيق متطلبات الأمن السيبراني ونشرها حتى تلتزم بها الجهة.",
    "page": 17
@@ -74,7 +74,7 @@
    "id": "1-4",
    "domain": "1",
    "title_en": "Cybersecurity Roles and Responsibilities",
-   "title_ar": "أدوار الأمن السيبراني ومسؤولياته",
+   "title_ar": "أدوار ومسؤوليات الأمن السيبراني",
    "objective_en": "Define clear cybersecurity roles and responsibilities for everyone involved in the controls.",
    "objective_ar": "تحديد أدوار الأمن السيبراني ومسؤولياته بوضوح لكل من يشارك في تطبيق الضوابط.",
    "page": 17
@@ -92,7 +92,7 @@
    "id": "1-6",
    "domain": "1",
    "title_en": "Cybersecurity in Information and Technology Project Management",
-   "title_ar": "الأمن السيبراني في إدارة مشاريع تقنية المعلومات",
+   "title_ar": "الأمن السيبراني ضمن إدارة المشاريع المعلوماتية والتقنية",
    "objective_en": "Build cybersecurity requirements into technology projects and change management from the start.",
    "objective_ar": "إدخال متطلبات الأمن السيبراني في مشاريع التقنية وإدارة التغيير منذ البداية.",
    "page": 18
@@ -101,8 +101,8 @@
    "id": "1-7",
    "domain": "1",
    "title_en": "Compliance with Cybersecurity Standards, Laws and Regulations",
-   "title_ar": "الالتزام بمعايير الأمن السيبراني وتشريعاته",
-   "objective_en": "Keep the cybersecurity program aligned with the relevant national and international obligations.",
+   "title_ar": "الالتزام بتشريعات وتنظيمات ومعايير الأمن السيبراني",
+   "objective_en": "Keep the cybersecurity programme aligned with the relevant national and international obligations.",
    "objective_ar": "إبقاء برنامج الأمن السيبراني متوافقا مع الالتزامات الوطنية والدولية ذات العلاقة.",
    "page": 19
   },
@@ -119,9 +119,9 @@
    "id": "1-9",
    "domain": "1",
    "title_en": "Cybersecurity in Human Resources",
-   "title_ar": "الأمن السيبراني في الموارد البشرية",
+   "title_ar": "الأمن السيبراني المتعلق بالموارد البشرية",
    "objective_en": "Cover cybersecurity before, during and after employment so people do not become a weak point.",
-   "objective_ar": "شمول الأمن السيبراني ما قبل التوظيف وأثناءه وما بعده، حتى لا يصبح الأفراد نقطة ضعف.",
+   "objective_ar": "مراعاة الأمن السيبراني قبل التوظيف وأثناءه وبعده، حتى لا يصبح الأفراد نقطة ضعف.",
    "page": 20
   },
   {
@@ -146,7 +146,7 @@
    "id": "2-2",
    "domain": "2",
    "title_en": "Identity and Access Management",
-   "title_ar": "إدارة الهويات والصلاحيات",
+   "title_ar": "إدارة هويات الدخول والصلاحيات",
    "objective_en": "Give the right people the right access, verify identity and review privileges over time.",
    "objective_ar": "منح الصلاحية المناسبة لمن يحتاج إليها والتحقق من هويته ومراجعة الصلاحيات دوريا.",
    "page": 22
@@ -155,9 +155,9 @@
    "id": "2-3",
    "domain": "2",
    "title_en": "Information System and Processing Facilities Protection",
-   "title_ar": "حماية أنظمة المعلومات ومرافق معالجتها",
-   "objective_en": "Harden systems, servers and devices and protect the facilities that process information.",
-   "objective_ar": "تحصين الأنظمة والخوادم والأجهزة وحماية المرافق التي تعالج المعلومات.",
+   "title_ar": "حماية الأنظمة وأجهزة معالجة المعلومات",
+   "objective_en": "Protect systems, servers and devices, and the facilities that process information.",
+   "objective_ar": "حماية الأنظمة والخوادم والأجهزة والمرافق التي تعالج المعلومات.",
    "page": 23
   },
   {
@@ -209,9 +209,9 @@
    "id": "2-9",
    "domain": "2",
    "title_en": "Backup and Recovery Management",
-   "title_ar": "إدارة النسخ الاحتياطي والاسترجاع",
+   "title_ar": "إدارة النسخ الاحتياطية",
    "objective_en": "Back up critical data and systems and test that they can be restored.",
-   "objective_ar": "نسخ البيانات والأنظمة الحرجة احتياطيا والتأكد من إمكان استرجاعها.",
+   "objective_ar": "نسخ البيانات والأنظمة الحرجة احتياطيا والتأكد من إمكان استعادتها.",
    "page": 27
   },
   {
@@ -228,7 +228,7 @@
    "domain": "2",
    "title_en": "Penetration Testing",
    "title_ar": "اختبار الاختراق",
-   "objective_en": "Test defenses through planned penetration testing and fix what it finds.",
+   "objective_en": "Test defences through planned penetration testing and fix what it finds.",
    "objective_ar": "اختبار الدفاعات باختبار اختراق مخطط له ومعالجة ما يكشفه.",
    "page": 28
   },
@@ -236,9 +236,9 @@
    "id": "2-12",
    "domain": "2",
    "title_en": "Cybersecurity Event Logs and Monitoring Management",
-   "title_ar": "إدارة سجلات أحداث الأمن السيبراني ومراقبتها",
-   "objective_en": "Collect, protect and monitor security event logs to detect activity early.",
-   "objective_ar": "جمع سجلات أحداث الأمن السيبراني وحمايتها ومراقبتها حتى تكتشف الأنشطة مبكرا.",
+   "title_ar": "إدارة سجلات الأحداث ومراقبة الأمن السيبراني",
+   "objective_en": "Collect and monitor security event logs to detect activity early.",
+   "objective_ar": "جمع سجلات أحداث الأمن السيبراني ومراقبتها حتى تكتشف الأنشطة مبكرا.",
    "page": 29
   },
   {
@@ -255,7 +255,7 @@
    "domain": "2",
    "title_en": "Physical Security",
    "title_ar": "الأمن المادي",
-   "objective_en": "Protect facilities and equipment from unauthorized physical access and damage.",
+   "objective_en": "Protect facilities and equipment from unauthorised physical access and damage.",
    "objective_ar": "حماية المرافق والمعدات من الوصول المادي غير المصرح به ومن التلف.",
    "page": 30
   },
@@ -263,9 +263,9 @@
    "id": "2-15",
    "domain": "2",
    "title_en": "Web Application Security",
-   "title_ar": "أمن تطبيقات الويب",
-   "objective_en": "Secure external web applications against common attacks throughout their lifecycle.",
-   "objective_ar": "حماية تطبيقات الويب الخارجية من الهجمات الشائعة طوال دورة حياتها.",
+   "title_ar": "حماية تطبيقات الويب",
+   "objective_en": "Protect external web applications from common attacks.",
+   "objective_ar": "حماية تطبيقات الويب الخارجية من الهجمات الشائعة.",
    "page": 31
   },
   {
@@ -281,16 +281,16 @@
    "id": "4-1",
    "domain": "4",
    "title_en": "Third-Party Cybersecurity",
-   "title_ar": "الأمن السيبراني للأطراف الخارجية",
+   "title_ar": "الأمن السيبراني المتعلق بالأطراف الخارجية",
    "objective_en": "Manage the cybersecurity risk that third parties and outsourcing bring to the entity.",
    "objective_ar": "إدارة مخاطر الأمن السيبراني التي تأتي من الأطراف الخارجية ومن الإسناد.",
-   "page": 49
+   "page": 33
   },
   {
    "id": "4-2",
    "domain": "4",
    "title_en": "Cloud Computing and Hosting Cybersecurity",
-   "title_ar": "الأمن السيبراني للحوسبة السحابية والاستضافة",
+   "title_ar": "الأمن السيبراني المتعلق بالحوسبة السحابية والاستضافة",
    "objective_en": "Set the cybersecurity requirements for using cloud computing and hosting services.",
    "objective_ar": "تحديد متطلبات الأمن السيبراني لاستخدام خدمات الحوسبة السحابية والاستضافة.",
    "page": 34
@@ -300,7 +300,7 @@
   {
    "id": "1-1-1",
    "subdomain": "1-1",
-   "summary_en": "Define, document and approve the cybersecurity strategy, backed by the authorized official and aligned with legal and regulatory requirements.",
+   "summary_en": "Define, document and approve the cybersecurity strategy, backed by the authorised official and aligned with legal and regulatory requirements.",
    "summary_ar": "تحديد استراتيجية الأمن السيبراني وتوثيقها واعتمادها بدعم من صاحب الصلاحية، بما يتوافق مع المتطلبات التشريعية والتنظيمية.",
    "page": 16
   },
@@ -371,7 +371,7 @@
    "id": "1-4-1",
    "subdomain": "1-4",
    "summary_en": "Define, document and approve the cybersecurity governance structure, roles and responsibilities and assign the people concerned.",
-   "summary_ar": "تحديد هيكل حوكمة الأمن السيبراني وأدواره ومسؤولياته وتوثيقها واعتمادها وإسنادها للمعنيين.",
+   "summary_ar": "تحديد هيكل حوكمة الأمن السيبراني وأدواره ومسؤولياته وتوثيقها واعتمادها وإسنادها إلى المعنيين.",
    "page": 17
   },
   {
@@ -419,8 +419,8 @@
   {
    "id": "1-6-2",
    "subdomain": "1-6",
-   "summary_en": "Cover cybersecurity in software and application development, including vulnerability assessment and secure review.",
-   "summary_ar": "إدخال الأمن السيبراني في تطوير البرمجيات والتطبيقات، ومنه تقييم الثغرات والمراجعة الآمنة.",
+   "summary_en": "Cover cybersecurity in software and application development, including vulnerability assessment and security review.",
+   "summary_ar": "إدخال الأمن السيبراني في تطوير البرمجيات والتطبيقات، ومنه تقييم الثغرات والمراجعة الأمنية.",
    "page": 19
   },
   {
@@ -448,7 +448,7 @@
    "id": "1-8-1",
    "subdomain": "1-8",
    "summary_en": "Periodically review how the entity implements its cybersecurity controls.",
-   "summary_ar": "المراجعة الدورية لتطبيق ضوابط الأمن السيبراني في الجهة.",
+   "summary_ar": "مراجعة تطبيق ضوابط الأمن السيبراني في الجهة دوريا.",
    "page": 19
   },
   {
@@ -461,7 +461,7 @@
   {
    "id": "1-8-3",
    "subdomain": "1-8",
-   "summary_en": "Document audit results with scope, findings, recommendations and corrective actions, and report them to the authorized official.",
+   "summary_en": "Document audit results with scope, findings, recommendations and corrective actions, and report them to the authorised official.",
    "summary_ar": "توثيق نتائج التدقيق بنطاقها وملاحظاتها وتوصياتها وإجراءاتها التصحيحية، ورفعها إلى صاحب الصلاحية.",
    "page": 20
   },
@@ -483,14 +483,14 @@
    "id": "1-9-3",
    "subdomain": "1-9",
    "summary_en": "Screen candidates and include confidentiality and non-disclosure clauses in their contracts.",
-   "summary_ar": "إجراء المسح الأمني للمرشحين، وإدراج بنود السرية وعدم الإفشاء في عقودهم.",
+   "summary_ar": "إجراء المسح الأمني للمرشحين، وإدراج بنود السرية وعدم الإفصاح في عقودهم.",
    "page": 20
   },
   {
    "id": "1-9-4",
    "subdomain": "1-9",
    "summary_en": "Cover cybersecurity at onboarding and during employment, including awareness.",
-   "summary_ar": "شمول الأمن السيبراني مرحلة الالتحاق ومدة الخدمة، ومنه التوعية.",
+   "summary_ar": "مراعاة الأمن السيبراني عند الالتحاق وطوال مدة الخدمة، ومنه التوعية.",
    "page": 20
   },
   {
@@ -510,14 +510,14 @@
   {
    "id": "1-10-1",
    "subdomain": "1-10",
-   "summary_en": "Build an awareness program that grows a positive cybersecurity culture and covers threats and risks.",
+   "summary_en": "Build an awareness programme that grows a positive cybersecurity culture and covers threats and risks.",
    "summary_ar": "إعداد برنامج توعية ينمي ثقافة إيجابية للأمن السيبراني، ويشمل التهديدات والمخاطر.",
    "page": 21
   },
   {
    "id": "1-10-2",
    "subdomain": "1-10",
-   "summary_en": "Deliver the awareness program across the entity through varied channels.",
+   "summary_en": "Deliver the awareness programme across the entity through varied channels.",
    "summary_ar": "تنفيذ برنامج التوعية في الجهة كلها بقنوات متنوعة.",
    "page": 21
   },
@@ -538,7 +538,7 @@
   {
    "id": "1-10-5",
    "subdomain": "1-10",
-   "summary_en": "Review the awareness and training program periodically.",
+   "summary_en": "Review the awareness and training programme periodically.",
    "summary_ar": "مراجعة برنامج التوعية والتدريب دوريا.",
    "page": 21
   },
@@ -601,8 +601,8 @@
   {
    "id": "2-2-3",
    "subdomain": "2-2",
-   "summary_en": "Cover essentials such as multifactor authentication, least privilege and periodic review of access rights.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى التحقق متعدد العناصر ومبدأ الحد الأدنى من الصلاحيات والمراجعة الدورية لحقوق الوصول.",
+   "summary_en": "Cover essentials such as multi-factor authentication, least privilege and periodic review of access rights.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى التحقق من الهوية متعدد العناصر ومبدأ الحد الأدنى من الصلاحيات والمراجعة الدورية لحقوق الوصول.",
    "page": 22
   },
   {
@@ -629,8 +629,8 @@
   {
    "id": "2-3-3",
    "subdomain": "2-3",
-   "summary_en": "Cover essentials such as advanced malware protection on workstations and servers, patching and secure hardening.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى الحماية المتقدمة من البرمجيات الخبيثة على محطات العمل والخوادم والتحديثات والتحصين.",
+   "summary_en": "Cover at least advanced malware protection on workstations and servers, strict limits on external storage media, patching, and clocks kept in step with one trusted source.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى حماية محطات العمل والخوادم من البرمجيات الخبيثة حماية متقدمة، وتقييد استخدام وسائط التخزين الخارجية، وتثبيت التحديثات، ومزامنة الساعات مركزيا مع مصدر موثوق.",
    "page": 23
   },
   {
@@ -657,8 +657,8 @@
   {
    "id": "2-4-3",
    "subdomain": "2-4",
-   "summary_en": "Cover essentials such as filtering phishing and spam, advanced protection, multifactor access and email authentication.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى ترشيح رسائل التصيد والرسائل غير المرغوبة والحماية المتقدمة والتحقق متعدد العناصر عند الدخول ومصادقة البريد.",
+   "summary_en": "Cover essentials such as filtering phishing and spam, advanced protection, multi-factor access and email authentication.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى ترشيح رسائل التصيد والرسائل غير المرغوبة والحماية المتقدمة والتحقق من الهوية متعدد العناصر عند الدخول ومصادقة البريد.",
    "page": 24
   },
   {
@@ -685,8 +685,8 @@
   {
    "id": "2-5-3",
    "subdomain": "2-5",
-   "summary_en": "Cover essentials such as network segmentation, boundary protection and filtering, and secure management of network devices.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى تجزئة الشبكة وحماية حدودها وترشيح ما يمر بها والإدارة الآمنة لأجهزتها.",
+   "summary_en": "Cover at least network segmentation, keeping production apart from testing and development, safe browsing, wireless protection, limits on ports and services, intrusion prevention and the security of DNS.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى تجزئة الشبكة وفصل بيئة الإنتاج عن بيئات الاختبار والتطوير، والتصفح الآمن، وحماية الشبكات اللاسلكية، وتقييد المنافذ والخدمات، ومنع الاختراق، وأمن نظام أسماء النطاقات.",
    "page": 24
   },
   {
@@ -714,7 +714,7 @@
    "id": "2-6-3",
    "subdomain": "2-6",
    "summary_en": "Cover essentials such as separating work data, encryption and secure wipe on loss or end of use.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى فصل بيانات العمل والتشفير والمسح الآمن عند الفقد أو انتهاء الاستخدام.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى فصل بيانات العمل، والتشفير، والمسح الآمن عند الفقد أو انتهاء الاستخدام.",
    "page": 25
   },
   {
@@ -777,28 +777,28 @@
    "id": "2-9-1",
    "subdomain": "2-9",
    "summary_en": "Define, document and approve backup and recovery requirements.",
-   "summary_ar": "تحديد متطلبات النسخ الاحتياطي والاسترجاع وتوثيقها واعتمادها.",
+   "summary_ar": "تحديد متطلبات النسخ الاحتياطي والاستعادة وتوثيقها واعتمادها.",
    "page": 27
   },
   {
    "id": "2-9-2",
    "subdomain": "2-9",
    "summary_en": "Implement the backup and recovery requirements.",
-   "summary_ar": "تطبيق متطلبات النسخ الاحتياطي والاسترجاع.",
+   "summary_ar": "تطبيق متطلبات النسخ الاحتياطي والاستعادة.",
    "page": 27
   },
   {
    "id": "2-9-3",
    "subdomain": "2-9",
    "summary_en": "Cover essentials such as backing up critical assets, secure storage and periodic recovery testing.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى النسخ الاحتياطي للأصول الحرجة والتخزين الآمن واختبار الاسترجاع دوريا.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى النسخ الاحتياطي للأصول الحرجة والتخزين الآمن واختبار الاستعادة دوريا.",
    "page": 27
   },
   {
    "id": "2-9-4",
    "subdomain": "2-9",
    "summary_en": "Review the backup and recovery requirements periodically.",
-   "summary_ar": "مراجعة متطلبات النسخ الاحتياطي والاسترجاع دوريا.",
+   "summary_ar": "مراجعة متطلبات النسخ الاحتياطي والاستعادة دوريا.",
    "page": 27
   },
   {
@@ -847,7 +847,7 @@
    "id": "2-11-3",
    "subdomain": "2-11",
    "summary_en": "Cover essentials such as testing all externally exposed services and testing on a periodic basis.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى اختبار الخدمات المتاحة من الخارج كلها والاختبار الدوري.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى اختبار الخدمات المتاحة من الخارج كلها، وتكرار الاختبار دوريا.",
    "page": 28
   },
   {
@@ -874,8 +874,8 @@
   {
    "id": "2-12-3",
    "subdomain": "2-12",
-   "summary_en": "Cover essentials such as logging for critical assets, protecting the logs and continuous monitoring.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى تفعيل السجلات للأصول الحرجة وحماية السجلات والمراقبة المستمرة.",
+   "summary_en": "Cover at least logs for critical assets, privileged accounts and remote access, continuous monitoring, and keeping the logs for no less than 12 months.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى تفعيل السجلات للأصول الحساسة ولحسابات الصلاحيات الهامة ولعمليات الدخول عن بعد، والمراقبة المستمرة، والاحتفاظ بالسجلات مدة لا تقل عن 12 شهرا.",
    "page": 29
   },
   {
@@ -916,7 +916,7 @@
   {
    "id": "2-14-1",
    "subdomain": "2-14",
-   "summary_en": "Define, document and approve physical security requirements against unauthorized access, loss, theft and damage.",
+   "summary_en": "Define, document and approve physical security requirements against unauthorised access, loss, theft and damage.",
    "summary_ar": "تحديد متطلبات الأمن المادي وتوثيقها واعتمادها، للحماية من الوصول غير المصرح به والفقد والسرقة والتلف.",
    "page": 30
   },
@@ -958,8 +958,8 @@
   {
    "id": "2-15-3",
    "subdomain": "2-15",
-   "summary_en": "Cover essentials such as a web application firewall, secure development and multi-tier protection.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار تطبيقات الويب والتطوير الآمن والحماية متعددة الطبقات.",
+   "summary_en": "Cover at least a web application firewall, a multi-tier design, secure protocols such as HTTPS, and multi-factor authentication for the users.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار حماية تطبيقات الويب، والمعمارية متعددة المستويات، والبروتوكولات الآمنة مثل HTTPS، والتحقق من هوية المستخدمين بأكثر من عنصر.",
    "page": 31
   },
   {
@@ -1008,7 +1008,7 @@
    "id": "4-1-2",
    "subdomain": "4-1",
    "summary_en": "Cover contract essentials such as non-disclosure clauses and secure removal of the entity's data at the end of service.",
-   "summary_ar": "تشمل العقود في حدها الأدنى بنود عدم الإفشاء والإزالة الآمنة لبيانات الجهة عند انتهاء الخدمة.",
+   "summary_ar": "تشمل العقود في حدها الأدنى بنود عدم الإفصاح والإزالة الآمنة لبيانات الجهة عند انتهاء الخدمة.",
    "page": 33
   },
   {
@@ -1042,8 +1042,8 @@
   {
    "id": "4-2-3",
    "subdomain": "4-2",
-   "summary_en": "Cover essentials such as protecting and locating the entity's data with the provider and separating the entity's environment.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى حماية بيانات الجهة لدى مزود الخدمة وتحديد موقعها وفصل بيئة الجهة.",
+   "summary_en": "Cover at least protecting the entity's data with the provider according to its classification, getting it back in a usable form when the service ends, and separating the entity's environment from others.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى حماية بيانات الجهة لدى مزود الخدمة بحسب تصنيفها، واستعادتها بصيغة قابلة للاستخدام عند انتهاء الخدمة، وفصل بيئة الجهة عن بيئات غيرها.",
    "page": 34
   },
   {
@@ -1462,7 +1462,7 @@
   },
   {
    "id": "rights",
-   "en": "Honor data subject rights to access, correct and destroy their data.",
+   "en": "Honour data subject rights to access, correct and destroy their data.",
    "ar": "تمكين صاحب البيانات من حقوقه في الوصول إليها وتصحيحها وإتلافها."
   },
   {
@@ -1508,8 +1508,8 @@
  ],
  "sources": {
   "note": {
-   "en": "Rawshan is an independent tool. The controls belong to the NCA. Control numbers, titles and page numbers follow the NCA official English text of ECC-2:2024. The summaries, mappings and notes are our own work and are kept apart from the official text.",
-   "ar": "روشن أداة مستقلة والضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقام الضوابط وعناوينها وأرقام صفحاتها من النص الإنجليزي الرسمي للإصدار ECC-2 لعام 2024، أما الملخصات والمقابلات والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
+   "en": "Rawshan is an independent tool. The controls belong to the NCA. Control numbers, titles and page numbers follow the NCA official English text of ECC-2:2024, and the Arabic titles are the NCA's own. The summaries, mappings and notes are our own work and are kept apart from the official text.",
+   "ar": "روشن أداة مستقلة والضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقام الضوابط وأرقام صفحاتها من النص الإنجليزي الرسمي للإصدار ECC-2 لعام 2024، وعناوينها بالعربية كما تسميها الهيئة، أما الملخصات والمقابلات والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
   },
   "sources": [
    {
@@ -1679,7 +1679,7 @@
   },
   "readiness.assessed": {
    "en": "{n} of {total} controls assessed",
-   "ar": "قيمت {n} من {total} ضوابط"
+   "ar": "الضوابط المقيمة {n} من {total}"
   },
   "band.initial": {
    "en": "Initial",
@@ -1710,7 +1710,7 @@
    "ar": "البحث في الضوابط"
   },
   "search.placeholder": {
-   "en": "Search by control number or word",
+   "en": "Control number or word",
    "ar": "ابحث برقم الضابط أو بكلمة"
   },
   "filter.all": {
@@ -1755,7 +1755,7 @@
   },
   "appl.title": {
    "en": "Which NCA controls apply to you",
-   "ar": "أي ضوابط الهيئة تنطبق عليك"
+   "ar": "ما ينطبق عليك من ضوابط الهيئة"
   },
   "appl.name": {
    "en": "Framework",
@@ -1846,8 +1846,8 @@
    "ar": "النص الرسمي"
   },
   "about.source": {
-   "en": "The controls belong to the NCA. Control numbers, titles and page numbers follow its official English text. The summaries, the crosswalk and the notes are our own work and are kept apart from the official text.",
-   "ar": "الضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقامها وعناوينها وأرقام صفحاتها من نصها الإنجليزي الرسمي، أما الملخصات والمقابلة والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
+   "en": "The controls belong to the NCA. Control numbers, titles and page numbers follow its official English text, and the Arabic titles are the NCA's own. The summaries, the crosswalk and the notes are our own work and are kept apart from the official text.",
+   "ar": "الضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقامها وأرقام صفحاتها من نصها الإنجليزي الرسمي، وعناوينها بالعربية كما تسميها الهيئة، أما الملخصات والمقابلة والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
   },
   "about.disclaimer": {
    "en": "Not affiliated with or endorsed by the NCA. Use it to help with the work, and rely on the official documents for compliance decisions.",
@@ -1874,7 +1874,7 @@
    "ar": "الشيفرة على GitHub"
   },
   "footer.license": {
-   "en": "MIT license. The ECC belongs to the NCA.",
+   "en": "MIT licence. The ECC belongs to the NCA.",
    "ar": "برخصة MIT، والضوابط الأساسية ملك للهيئة الوطنية للأمن السيبراني."
   },
   "footer.version": {
@@ -1924,6 +1924,10 @@
   "source.line": {
    "en": "Built on ECC-2:2024, issued by the National Cybersecurity Authority",
    "ar": "مبني على الإصدار ECC-2 لعام 2024 الصادر عن الهيئة الوطنية للأمن السيبراني"
+  },
+  "count.of": {
+   "en": "{n} of {total}",
+   "ar": "{n} من {total}"
   },
   "col.band": {
    "en": "Level",

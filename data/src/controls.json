@@ -3,7 +3,7 @@
   {
    "id": "1-1-1",
    "subdomain": "1-1",
-   "summary_en": "Define, document and approve the cybersecurity strategy, backed by the authorized official and aligned with legal and regulatory requirements.",
+   "summary_en": "Define, document and approve the cybersecurity strategy, backed by the authorised official and aligned with legal and regulatory requirements.",
    "summary_ar": "تحديد استراتيجية الأمن السيبراني وتوثيقها واعتمادها بدعم من صاحب الصلاحية، بما يتوافق مع المتطلبات التشريعية والتنظيمية.",
    "page": 16
   },
@@ -74,7 +74,7 @@
    "id": "1-4-1",
    "subdomain": "1-4",
    "summary_en": "Define, document and approve the cybersecurity governance structure, roles and responsibilities and assign the people concerned.",
-   "summary_ar": "تحديد هيكل حوكمة الأمن السيبراني وأدواره ومسؤولياته وتوثيقها واعتمادها وإسنادها للمعنيين.",
+   "summary_ar": "تحديد هيكل حوكمة الأمن السيبراني وأدواره ومسؤولياته وتوثيقها واعتمادها وإسنادها إلى المعنيين.",
    "page": 17
   },
   {
@@ -122,8 +122,8 @@
   {
    "id": "1-6-2",
    "subdomain": "1-6",
-   "summary_en": "Cover cybersecurity in software and application development, including vulnerability assessment and secure review.",
-   "summary_ar": "إدخال الأمن السيبراني في تطوير البرمجيات والتطبيقات، ومنه تقييم الثغرات والمراجعة الآمنة.",
+   "summary_en": "Cover cybersecurity in software and application development, including vulnerability assessment and security review.",
+   "summary_ar": "إدخال الأمن السيبراني في تطوير البرمجيات والتطبيقات، ومنه تقييم الثغرات والمراجعة الأمنية.",
    "page": 19
   },
   {
@@ -151,7 +151,7 @@
    "id": "1-8-1",
    "subdomain": "1-8",
    "summary_en": "Periodically review how the entity implements its cybersecurity controls.",
-   "summary_ar": "المراجعة الدورية لتطبيق ضوابط الأمن السيبراني في الجهة.",
+   "summary_ar": "مراجعة تطبيق ضوابط الأمن السيبراني في الجهة دوريا.",
    "page": 19
   },
   {
@@ -164,7 +164,7 @@
   {
    "id": "1-8-3",
    "subdomain": "1-8",
-   "summary_en": "Document audit results with scope, findings, recommendations and corrective actions, and report them to the authorized official.",
+   "summary_en": "Document audit results with scope, findings, recommendations and corrective actions, and report them to the authorised official.",
    "summary_ar": "توثيق نتائج التدقيق بنطاقها وملاحظاتها وتوصياتها وإجراءاتها التصحيحية، ورفعها إلى صاحب الصلاحية.",
    "page": 20
   },
@@ -186,14 +186,14 @@
    "id": "1-9-3",
    "subdomain": "1-9",
    "summary_en": "Screen candidates and include confidentiality and non-disclosure clauses in their contracts.",
-   "summary_ar": "إجراء المسح الأمني للمرشحين، وإدراج بنود السرية وعدم الإفشاء في عقودهم.",
+   "summary_ar": "إجراء المسح الأمني للمرشحين، وإدراج بنود السرية وعدم الإفصاح في عقودهم.",
    "page": 20
   },
   {
    "id": "1-9-4",
    "subdomain": "1-9",
    "summary_en": "Cover cybersecurity at onboarding and during employment, including awareness.",
-   "summary_ar": "شمول الأمن السيبراني مرحلة الالتحاق ومدة الخدمة، ومنه التوعية.",
+   "summary_ar": "مراعاة الأمن السيبراني عند الالتحاق وطوال مدة الخدمة، ومنه التوعية.",
    "page": 20
   },
   {
@@ -213,14 +213,14 @@
   {
    "id": "1-10-1",
    "subdomain": "1-10",
-   "summary_en": "Build an awareness program that grows a positive cybersecurity culture and covers threats and risks.",
+   "summary_en": "Build an awareness programme that grows a positive cybersecurity culture and covers threats and risks.",
    "summary_ar": "إعداد برنامج توعية ينمي ثقافة إيجابية للأمن السيبراني، ويشمل التهديدات والمخاطر.",
    "page": 21
   },
   {
    "id": "1-10-2",
    "subdomain": "1-10",
-   "summary_en": "Deliver the awareness program across the entity through varied channels.",
+   "summary_en": "Deliver the awareness programme across the entity through varied channels.",
    "summary_ar": "تنفيذ برنامج التوعية في الجهة كلها بقنوات متنوعة.",
    "page": 21
   },
@@ -241,7 +241,7 @@
   {
    "id": "1-10-5",
    "subdomain": "1-10",
-   "summary_en": "Review the awareness and training program periodically.",
+   "summary_en": "Review the awareness and training programme periodically.",
    "summary_ar": "مراجعة برنامج التوعية والتدريب دوريا.",
    "page": 21
   },
@@ -304,8 +304,8 @@
   {
    "id": "2-2-3",
    "subdomain": "2-2",
-   "summary_en": "Cover essentials such as multifactor authentication, least privilege and periodic review of access rights.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى التحقق متعدد العناصر ومبدأ الحد الأدنى من الصلاحيات والمراجعة الدورية لحقوق الوصول.",
+   "summary_en": "Cover essentials such as multi-factor authentication, least privilege and periodic review of access rights.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى التحقق من الهوية متعدد العناصر ومبدأ الحد الأدنى من الصلاحيات والمراجعة الدورية لحقوق الوصول.",
    "page": 22
   },
   {
@@ -332,8 +332,8 @@
   {
    "id": "2-3-3",
    "subdomain": "2-3",
-   "summary_en": "Cover essentials such as advanced malware protection on workstations and servers, patching and secure hardening.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى الحماية المتقدمة من البرمجيات الخبيثة على محطات العمل والخوادم والتحديثات والتحصين.",
+   "summary_en": "Cover at least advanced malware protection on workstations and servers, strict limits on external storage media, patching, and clocks kept in step with one trusted source.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى حماية محطات العمل والخوادم من البرمجيات الخبيثة حماية متقدمة، وتقييد استخدام وسائط التخزين الخارجية، وتثبيت التحديثات، ومزامنة الساعات مركزيا مع مصدر موثوق.",
    "page": 23
   },
   {
@@ -360,8 +360,8 @@
   {
    "id": "2-4-3",
    "subdomain": "2-4",
-   "summary_en": "Cover essentials such as filtering phishing and spam, advanced protection, multifactor access and email authentication.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى ترشيح رسائل التصيد والرسائل غير المرغوبة والحماية المتقدمة والتحقق متعدد العناصر عند الدخول ومصادقة البريد.",
+   "summary_en": "Cover essentials such as filtering phishing and spam, advanced protection, multi-factor access and email authentication.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى ترشيح رسائل التصيد والرسائل غير المرغوبة والحماية المتقدمة والتحقق من الهوية متعدد العناصر عند الدخول ومصادقة البريد.",
    "page": 24
   },
   {
@@ -388,8 +388,8 @@
   {
    "id": "2-5-3",
    "subdomain": "2-5",
-   "summary_en": "Cover essentials such as network segmentation, boundary protection and filtering, and secure management of network devices.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى تجزئة الشبكة وحماية حدودها وترشيح ما يمر بها والإدارة الآمنة لأجهزتها.",
+   "summary_en": "Cover at least network segmentation, keeping production apart from testing and development, safe browsing, wireless protection, limits on ports and services, intrusion prevention and the security of DNS.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى تجزئة الشبكة وفصل بيئة الإنتاج عن بيئات الاختبار والتطوير، والتصفح الآمن، وحماية الشبكات اللاسلكية، وتقييد المنافذ والخدمات، ومنع الاختراق، وأمن نظام أسماء النطاقات.",
    "page": 24
   },
   {
@@ -417,7 +417,7 @@
    "id": "2-6-3",
    "subdomain": "2-6",
    "summary_en": "Cover essentials such as separating work data, encryption and secure wipe on loss or end of use.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى فصل بيانات العمل والتشفير والمسح الآمن عند الفقد أو انتهاء الاستخدام.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى فصل بيانات العمل، والتشفير، والمسح الآمن عند الفقد أو انتهاء الاستخدام.",
    "page": 25
   },
   {
@@ -480,28 +480,28 @@
    "id": "2-9-1",
    "subdomain": "2-9",
    "summary_en": "Define, document and approve backup and recovery requirements.",
-   "summary_ar": "تحديد متطلبات النسخ الاحتياطي والاسترجاع وتوثيقها واعتمادها.",
+   "summary_ar": "تحديد متطلبات النسخ الاحتياطي والاستعادة وتوثيقها واعتمادها.",
    "page": 27
   },
   {
    "id": "2-9-2",
    "subdomain": "2-9",
    "summary_en": "Implement the backup and recovery requirements.",
-   "summary_ar": "تطبيق متطلبات النسخ الاحتياطي والاسترجاع.",
+   "summary_ar": "تطبيق متطلبات النسخ الاحتياطي والاستعادة.",
    "page": 27
   },
   {
    "id": "2-9-3",
    "subdomain": "2-9",
    "summary_en": "Cover essentials such as backing up critical assets, secure storage and periodic recovery testing.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى النسخ الاحتياطي للأصول الحرجة والتخزين الآمن واختبار الاسترجاع دوريا.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى النسخ الاحتياطي للأصول الحرجة والتخزين الآمن واختبار الاستعادة دوريا.",
    "page": 27
   },
   {
    "id": "2-9-4",
    "subdomain": "2-9",
    "summary_en": "Review the backup and recovery requirements periodically.",
-   "summary_ar": "مراجعة متطلبات النسخ الاحتياطي والاسترجاع دوريا.",
+   "summary_ar": "مراجعة متطلبات النسخ الاحتياطي والاستعادة دوريا.",
    "page": 27
   },
   {
@@ -550,7 +550,7 @@
    "id": "2-11-3",
    "subdomain": "2-11",
    "summary_en": "Cover essentials such as testing all externally exposed services and testing on a periodic basis.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى اختبار الخدمات المتاحة من الخارج كلها والاختبار الدوري.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى اختبار الخدمات المتاحة من الخارج كلها، وتكرار الاختبار دوريا.",
    "page": 28
   },
   {
@@ -577,8 +577,8 @@
   {
    "id": "2-12-3",
    "subdomain": "2-12",
-   "summary_en": "Cover essentials such as logging for critical assets, protecting the logs and continuous monitoring.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى تفعيل السجلات للأصول الحرجة وحماية السجلات والمراقبة المستمرة.",
+   "summary_en": "Cover at least logs for critical assets, privileged accounts and remote access, continuous monitoring, and keeping the logs for no less than 12 months.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى تفعيل السجلات للأصول الحساسة ولحسابات الصلاحيات الهامة ولعمليات الدخول عن بعد، والمراقبة المستمرة، والاحتفاظ بالسجلات مدة لا تقل عن 12 شهرا.",
    "page": 29
   },
   {
@@ -619,7 +619,7 @@
   {
    "id": "2-14-1",
    "subdomain": "2-14",
-   "summary_en": "Define, document and approve physical security requirements against unauthorized access, loss, theft and damage.",
+   "summary_en": "Define, document and approve physical security requirements against unauthorised access, loss, theft and damage.",
    "summary_ar": "تحديد متطلبات الأمن المادي وتوثيقها واعتمادها، للحماية من الوصول غير المصرح به والفقد والسرقة والتلف.",
    "page": 30
   },
@@ -661,8 +661,8 @@
   {
    "id": "2-15-3",
    "subdomain": "2-15",
-   "summary_en": "Cover essentials such as a web application firewall, secure development and multi-tier protection.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار تطبيقات الويب والتطوير الآمن والحماية متعددة الطبقات.",
+   "summary_en": "Cover at least a web application firewall, a multi-tier design, secure protocols such as HTTPS, and multi-factor authentication for the users.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى جدار حماية تطبيقات الويب، والمعمارية متعددة المستويات، والبروتوكولات الآمنة مثل HTTPS، والتحقق من هوية المستخدمين بأكثر من عنصر.",
    "page": 31
   },
   {
@@ -711,7 +711,7 @@
    "id": "4-1-2",
    "subdomain": "4-1",
    "summary_en": "Cover contract essentials such as non-disclosure clauses and secure removal of the entity's data at the end of service.",
-   "summary_ar": "تشمل العقود في حدها الأدنى بنود عدم الإفشاء والإزالة الآمنة لبيانات الجهة عند انتهاء الخدمة.",
+   "summary_ar": "تشمل العقود في حدها الأدنى بنود عدم الإفصاح والإزالة الآمنة لبيانات الجهة عند انتهاء الخدمة.",
    "page": 33
   },
   {
@@ -745,8 +745,8 @@
   {
    "id": "4-2-3",
    "subdomain": "4-2",
-   "summary_en": "Cover essentials such as protecting and locating the entity's data with the provider and separating the entity's environment.",
-   "summary_ar": "تشمل المتطلبات في حدها الأدنى حماية بيانات الجهة لدى مزود الخدمة وتحديد موقعها وفصل بيئة الجهة.",
+   "summary_en": "Cover at least protecting the entity's data with the provider according to its classification, getting it back in a usable form when the service ends, and separating the entity's environment from others.",
+   "summary_ar": "تشمل المتطلبات في حدها الأدنى حماية بيانات الجهة لدى مزود الخدمة بحسب تصنيفها، واستعادتها بصيغة قابلة للاستخدام عند انتهاء الخدمة، وفصل بيئة الجهة عن بيئات غيرها.",
    "page": 34
   },
   {

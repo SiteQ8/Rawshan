@@ -93,7 +93,7 @@
   },
   "readiness.assessed": {
     "en": "{n} of {total} controls assessed",
-    "ar": "قيمت {n} من {total} ضوابط"
+    "ar": "الضوابط المقيمة {n} من {total}"
   },
   "band.initial": {
     "en": "Initial",
@@ -124,7 +124,7 @@
     "ar": "البحث في الضوابط"
   },
   "search.placeholder": {
-    "en": "Search by control number or word",
+    "en": "Control number or word",
     "ar": "ابحث برقم الضابط أو بكلمة"
   },
   "filter.all": {
@@ -169,7 +169,7 @@
   },
   "appl.title": {
     "en": "Which NCA controls apply to you",
-    "ar": "أي ضوابط الهيئة تنطبق عليك"
+    "ar": "ما ينطبق عليك من ضوابط الهيئة"
   },
   "appl.name": {
     "en": "Framework",
@@ -260,8 +260,8 @@
     "ar": "النص الرسمي"
   },
   "about.source": {
-    "en": "The controls belong to the NCA. Control numbers, titles and page numbers follow its official English text. The summaries, the crosswalk and the notes are our own work and are kept apart from the official text.",
-    "ar": "الضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقامها وعناوينها وأرقام صفحاتها من نصها الإنجليزي الرسمي، أما الملخصات والمقابلة والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
+    "en": "The controls belong to the NCA. Control numbers, titles and page numbers follow its official English text, and the Arabic titles are the NCA's own. The summaries, the crosswalk and the notes are our own work and are kept apart from the official text.",
+    "ar": "الضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقامها وأرقام صفحاتها من نصها الإنجليزي الرسمي، وعناوينها بالعربية كما تسميها الهيئة، أما الملخصات والمقابلة والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
   },
   "about.disclaimer": {
     "en": "Not affiliated with or endorsed by the NCA. Use it to help with the work, and rely on the official documents for compliance decisions.",
@@ -288,7 +288,7 @@
     "ar": "الشيفرة على GitHub"
   },
   "footer.license": {
-    "en": "MIT license. The ECC belongs to the NCA.",
+    "en": "MIT licence. The ECC belongs to the NCA.",
     "ar": "برخصة MIT، والضوابط الأساسية ملك للهيئة الوطنية للأمن السيبراني."
   },
   "footer.version": {
@@ -338,6 +338,10 @@
   "source.line": {
     "en": "Built on ECC-2:2024, issued by the National Cybersecurity Authority",
     "ar": "مبني على الإصدار ECC-2 لعام 2024 الصادر عن الهيئة الوطنية للأمن السيبراني"
+  },
+  "count.of": {
+    "en": "{n} of {total}",
+    "ar": "{n} من {total}"
   },
   "col.band": {
     "en": "Level",

@@ -1,21 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="Rawshan">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> Rawshan | روشن
 
-# Rawshan | روشن
+<!-- film -->
+![Ten seconds of Rawshan: an invented organisation marks its four backup controls, then shows what is left](docs/about/flow-en.gif)
 
-A working register for Saudi Arabia's Essential Cybersecurity Controls (ECC-2:2024), issued by the National Cybersecurity Authority (NCA). Set the status of each of the 108 controls and see readiness for each of the four domains and overall. It runs in the browser in Arabic and English, and comes with an MCP server.
+Assess Saudi Arabia’s Essential Cybersecurity Controls and see what is left.
 
-Open it at **https://rawshan.3li.info**
+**[Open it](https://rawshan.3li.info/)** | [How it works](https://rawshan.3li.info/about/en/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
-[بالعربية](#بالعربية)
-
-![The register in Arabic: the readiness summary, the list of domains and the controls](media/register-ar.png)
+The controls are the ECC-2:2024 of the National Cybersecurity Authority (NCA). Rawshan runs in the browser, in Arabic and English, and comes with an MCP server.
 
 ## How to use it
 
@@ -53,7 +46,7 @@ Below 30 percent the level is initial, from 30 developing, from 60 defined and f
 | NCA National Cryptographic Standards (NCS-2:2026, issued 13 December 2026) | Referenced by the cryptography controls |
 | NCA schedule of cybersecurity violations and penalties, October 2026 | What it costs to ignore the controls |
 
-The repository does not copy the NCA's wording. Control numbers, titles and page numbers follow its official English text. The summaries, the crosswalk and the notes are our own work and are kept apart from the official text. Rawshan is not affiliated with or endorsed by the NCA.
+The repository does not copy the NCA's wording. Control numbers, titles and page numbers follow its official English text, and the Arabic titles are the NCA's own. The summaries, the crosswalk and the notes are our own work and are kept apart from the official text. Rawshan is not affiliated with or endorsed by the NCA.
 
 ## MCP server
 
@@ -101,16 +94,24 @@ A rawshan (روشن) is the carved wooden window of old houses in the Hijaz. Peo
 
 <div dir="rtl">
 
-روشن سجل عمل للضوابط الأساسية للأمن السيبراني في المملكة العربية السعودية، وهي الإصدار ECC-2 لعام 2024 الصادر عن الهيئة الوطنية للأمن السيبراني، فتحدد حالة كل ضابط من الضوابط وعددها 108، وترى الجاهزية لكل مكون من المكونات الأربعة ثم الجاهزية الإجمالية.
+<!-- film-ar -->
+![عشر ثوان من روشن، جهة مختلقة تحدد حالة ضوابط النسخ الاحتياطي الأربعة ثم تعرض ما بقي عليها](docs/about/flow.gif)
+
+قيم جهتك على الضوابط الأساسية للأمن السيبراني في السعودية، واعرف ما بقي عليك منها.
+
+**[افتحها](https://rawshan.3li.info/)** | [شرحها](https://rawshan.3li.info/about/)
+<!-- /film-ar -->
+
+الضوابط هي الإصدار ECC-2 لعام 2024 الصادر عن الهيئة الوطنية للأمن السيبراني وعددها 108، ويعمل روشن في المتصفح بالعربية والإنجليزية ومعه خادم MCP.
 
 ### كيف تستخدمه
 
-1. قيم الضوابط، ولكل ضابط ملخص بالعربية والإنجليزية ورقم صفحته في وثيقة الهيئة، فاختر له مطبق أو مطبق جزئيا أو غير مطبق أو غير منطبق، واكتب ملاحظتك.
+1. حدد حالة كل ضابط من الضوابط الموزعة على 4 مكونات و28 مكونا فرعيا، مطبق أو مطبق جزئيا أو غير مطبق أو غير منطبق، واكتب ملاحظتك، ومع كل ضابط ملخص بالعربية والإنجليزية ورقم صفحته في وثيقة الهيئة.
 2. اقرأ النتيجة لكل مكون وللسجل كله، ومعها مستوى من مبدئي إلى محكم.
-3. اعرف ما يلزمك غيرها، ففي قسم قابلية التطبيق على من تنطبق ضوابط الأنظمة الحساسة والأنظمة التشغيلية والحوسبة السحابية والبيانات والعمل عن بعد.
+3. اعرف ما يلزمك سواها، فقسم قابلية التطبيق يبين من تنطبق عليه ضوابط الأنظمة الحساسة والأنظمة التشغيلية والحوسبة السحابية والبيانات والعمل عن بعد.
 4. ارجع إلى المقابلة لتعرف ما يقابل كل مكون فرعي في ISO 27001 وNIST CSF 2.0.
 5. راجع أهم التزامات نظام حماية البيانات الشخصية التي ترافق الضوابط.
-6. اطبع التقرير، أو صدر التقييم في ملف JSON يقرؤه خادم MCP ويحسب نتيجته.
+6. اطبع التقرير، أو احفظ التقييم في ملف JSON يقرؤه خادم MCP ويحسب نتيجته.
 
 ويبقى كل ما تكتبه في متصفحك، فلا حسابات ولا تتبع، ولا يخرج التقييم من جهازك إلا إذا صدرته.
 
@@ -120,48 +121,30 @@ A rawshan (روشن) is the carved wooden window of old houses in the Hijaz. Peo
 
 ### المصادر
 
-الضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقامها وعناوينها وأرقام صفحاتها من نصها الإنجليزي الرسمي، أما الملخصات والمقابلة والملاحظات فمن عملنا ومفصولة عن النص الرسمي، ولا صلة لروشن بالهيئة ولم تعتمده.
+الضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقامها وأرقام صفحاتها من نصها الإنجليزي الرسمي، وعناوينها بالعربية كما تسميها الهيئة، أما الملخصات والمقابلة والملاحظات فمن عملنا ومفصولة عن النص الرسمي، ولا صلة لروشن بالهيئة ولم تعتمده.
 
 </div>
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Rawshan is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+The essential controls are part of the chapter on laws and standards in my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), and their match in ISO 27001 is part of the chapter on architecture. When the Authority issued its schedule of violations and penalties in 2026, I added it to the register first and then to the book.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). In 2026 the Saudi authority issued a schedule of penalties and a new edition of its cryptographic standards. Each went into the register with its link and date, and then into the book. It adds:
-
-- Which NCA framework applies to which kind of organisation (chapter 3, National Cybersecurity Governance)
-- The 108 essential controls of Saudi Arabia (chapter 4, Laws, Regulations, and Standards)
-- The main duties in the Saudi Personal Data Protection Law (chapter 10, Data Protection and Privacy Engineering)
-- What each subdomain matches in ISO 27001 and NIST CSF, the base of a control matrix (chapter 11, Security Architecture in Practice)
-
-The [About page](https://rawshan.3li.info/about/en/) shows where each of these lands in the book.
+Rawshan is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## في كتابي
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-روشن سجل عمل للضوابط الأساسية للأمن السيبراني في السعودية، تقيم به كل ضابط وتعرف ما بقي عليك.
+الضوابط الأساسية من موضوعات فصل الحوكمة في كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/)، وما يقابلها في ISO 27001 في فصل المعمارية، وحين أصدرت الهيئة في 2026 جدول المخالفات والعقوبات أضفته إلى السجل أولا ثم إلى الكتاب الإنجليزي.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
-
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
-
-في 2026 أصدرت الهيئة السعودية جدول المخالفات والعقوبات ونسخة جديدة من المعايير الوطنية للتشفير، فدخل كل منهما السجل برابطه وتاريخه ثم وصل إلى الكتاب.
-
-- الضوابط السعودية الأساسية وعددها 108، ملخصة بالعربية والإنجليزية (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- أي أطر الهيئة الوطنية للأمن السيبراني ينطبق على أي جهة (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- أهم التزامات نظام حماية البيانات الشخصية السعودي (الفصل 11، أمن البيانات والخصوصية)
-- ما يقابل كل مكون فرعي في ISO 27001 وNIST CSF، وهو نواة مصفوفة الضوابط في المعمارية (الفصل 13، المعمارية الأمنية)
-
-في [صفحة عن الأداة](https://rawshan.3li.info/about/) موضع كل إضافة من فصول الكتاب.
+روشن من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 

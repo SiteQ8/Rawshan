@@ -1,7 +1,7 @@
 {
   "note": {
-    "en": "Rawshan is an independent tool. The controls belong to the NCA. Control numbers, titles and page numbers follow the NCA official English text of ECC-2:2024. The summaries, mappings and notes are our own work and are kept apart from the official text.",
-    "ar": "روشن أداة مستقلة والضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقام الضوابط وعناوينها وأرقام صفحاتها من النص الإنجليزي الرسمي للإصدار ECC-2 لعام 2024، أما الملخصات والمقابلات والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
+    "en": "Rawshan is an independent tool. The controls belong to the NCA. Control numbers, titles and page numbers follow the NCA official English text of ECC-2:2024, and the Arabic titles are the NCA's own. The summaries, mappings and notes are our own work and are kept apart from the official text.",
+    "ar": "روشن أداة مستقلة والضوابط ملك للهيئة الوطنية للأمن السيبراني، وأرقام الضوابط وأرقام صفحاتها من النص الإنجليزي الرسمي للإصدار ECC-2 لعام 2024، وعناوينها بالعربية كما تسميها الهيئة، أما الملخصات والمقابلات والملاحظات فمن عملنا ومفصولة عن النص الرسمي."
   },
   "sources": [
     {

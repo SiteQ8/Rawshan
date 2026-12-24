@@ -142,7 +142,7 @@ function renderSummary() {
     `<div class="summary-top">`
     + `<div class="overall"><div class="big ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness) || t('status.unset'))}</div>`
     + `<span class="lbl">${esc(t('readiness.overall'))}</span>`
-    + (bandLbl ? `<span class="band">${esc(bandLbl)}</span>` : '')
+    + (bandLbl ? `<span class="band">${esc(t('level.is', { l: bandLbl }))}</span>` : '')
     + `<p class="assessed">${esc(t('readiness.assessed', { n: ev.assessedTotal, total: ev.total }))}</p></div>`
     + `<div class="dombars">${doms}</div></div>`;
   $$('#summary .track > i').forEach((i) => { i.style.setProperty('width', i.dataset.w + '%'); });
@@ -306,7 +306,7 @@ function renderReport() {
     + `<button type="button" class="btn" data-act="print">${esc(t('report.print'))}</button>`
     + `<span class="assessed">${esc(t('report.generated', { d: today }))}</span></div>`
     + `<div class="rep-grid">`
-    + `<div class="rep-stat lead"><div class="n ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness) || t('status.unset'))}</div><div class="k">${esc(t('readiness.overall'))}${o.band ? (state.lang === 'ar' ? '، ' : ', ') + esc(bandLbl) : ''}</div></div>`
+    + `<div class="rep-stat lead"><div class="n ${o.readiness == null ? 'na' : ''}">${esc(pct(o.readiness) || t('status.unset'))}</div><div class="k">${esc(o.band ? t('readiness.level', { l: bandLbl }) : t('readiness.overall'))}</div></div>`
     + stat(c.implemented, 'met', 'status.implemented')
     + stat(c.partial, 'partial', 'status.partial')
     + stat(c.not_implemented, 'gap', 'status.notimplemented')

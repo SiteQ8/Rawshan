@@ -14,7 +14,7 @@
   "framework_id": "ecc",
   "framework_version": "ECC-2:2024"
  },
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "counts": {
   "domains": 4,
   "subdomains": 28,
@@ -1679,23 +1679,31 @@
   },
   "readiness.assessed": {
    "en": "{n} of {total} controls assessed",
-   "ar": "الضوابط المقيمة {n} من {total}"
+   "ar": "قيمت {n} من {total} ضوابط"
   },
-  "band.initial": {
-   "en": "Initial",
-   "ar": "مبدئي"
+  "readiness.level": {
+   "en": "Overall readiness, {l}",
+   "ar": "الجاهزية الإجمالية ومستواها {l}"
   },
-  "band.developing": {
-   "en": "Developing",
-   "ar": "قيد التطوير"
+  "level.is": {
+   "en": "Level: {l}",
+   "ar": "المستوى {l}"
   },
-  "band.defined": {
-   "en": "Defined",
-   "ar": "محدد"
+  "band.low": {
+   "en": "Low",
+   "ar": "منخفض"
   },
-  "band.managed": {
-   "en": "Managed",
-   "ar": "محكم"
+  "band.fair": {
+   "en": "Fair",
+   "ar": "متوسط"
+  },
+  "band.good": {
+   "en": "Good",
+   "ar": "جيد"
+  },
+  "band.high": {
+   "en": "High",
+   "ar": "مرتفع"
   },
   "register.title": {
    "en": "Control register",
@@ -1914,8 +1922,8 @@
    "ar": "مسح التقييم"
   },
   "action.cleared": {
-   "en": "Assessment cleared",
-   "ar": "مسح التقييم"
+   "en": "The assessment is empty now",
+   "ar": "التقييم فارغ الآن"
   },
   "action.resetConfirm": {
    "en": "Clear every status and note?",

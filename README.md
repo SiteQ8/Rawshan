@@ -13,7 +13,7 @@ The controls are the ECC-2:2024 of the National Cybersecurity Authority (NCA). R
 ## How to use it
 
 1. **Assess the controls.** The 108 controls sit in 4 domains and 28 subdomains. Each has a summary in both languages and its page number in the NCA document. Mark it as implemented, partially implemented, not implemented or not applicable, and add a note.
-2. **Read the result.** Readiness is worked out for each domain and overall, with a level from initial to managed.
+2. **Read the result.** Readiness is worked out for each domain and overall, with a level from low to high.
 3. **See what else applies to you.** The ECC is the minimum. The applicability tab says who needs the NCA controls for critical systems, operational technology, cloud, data and telework.
 4. **Look up a standard.** The crosswalk lists the ISO 27001 and NIST CSF 2.0 references for each subdomain. The MCP server can also start from one of those references.
 5. **Check the privacy law.** The PDPL tab lists the main duties in the Saudi Personal Data Protection Law that sit beside the controls.
@@ -34,7 +34,7 @@ Readiness is the score over the controls you have assessed, leaving out the ones
 | Not implemented | 0 |
 | Not applicable | left out |
 
-Below 30 percent the level is initial, from 30 developing, from 60 defined and from 85 managed.
+Below 30 percent the level is low, from 30 fair, from 60 good and from 85 high.
 
 ## Sources
 
@@ -107,7 +107,7 @@ A rawshan (روشن) is the carved wooden window of old houses in the Hijaz. Peo
 ### كيف تستخدمه
 
 1. حدد حالة كل ضابط من الضوابط الموزعة على 4 مكونات و28 مكونا فرعيا، مطبق أو مطبق جزئيا أو غير مطبق أو غير منطبق، واكتب ملاحظتك، ومع كل ضابط ملخص بالعربية والإنجليزية ورقم صفحته في وثيقة الهيئة.
-2. اقرأ النتيجة لكل مكون وللسجل كله، ومعها مستوى من مبدئي إلى محكم.
+2. اقرأ النتيجة لكل مكون وللسجل كله، ومعها مستوى من منخفض إلى مرتفع.
 3. اعرف ما يلزمك سواها، فقسم قابلية التطبيق يبين من تنطبق عليه ضوابط الأنظمة الحساسة والأنظمة التشغيلية والحوسبة السحابية والبيانات والعمل عن بعد.
 4. ارجع إلى المقابلة لتعرف ما يقابل كل مكون فرعي في ISO 27001 وNIST CSF 2.0.
 5. راجع أهم التزامات نظام حماية البيانات الشخصية التي ترافق الضوابط.
@@ -117,7 +117,7 @@ A rawshan (روشن) is the carved wooden window of old houses in the Hijaz. Peo
 
 ### كيف تحسب الجاهزية
 
-تحسب الجاهزية من الضوابط التي قيمتها وحدها، فللمطبق منها نقطة كاملة وللمطبق جزئيا نصف نقطة، ولا يدخل غير المنطبق في الحساب، والمستوى مبدئي دون 30 بالمئة، وقيد التطوير من 30، ومحدد من 60، ومحكم من 85.
+تحسب الجاهزية من الضوابط التي قيمتها وحدها، فللمطبق منها نقطة كاملة وللمطبق جزئيا نصف نقطة، ولا يدخل غير المنطبق في الحساب، والمستوى منخفض دون 30 بالمئة، ومتوسط من 30، وجيد من 60، ومرتفع من 85.
 
 ### المصادر
 

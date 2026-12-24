@@ -8,16 +8,16 @@ test('schema and statuses', () => {
   assert.deepEqual(core.STATUSES, ['implemented', 'partial', 'not_implemented', 'not_applicable']);
 });
 
-test('maturity bands map at the thresholds', () => {
+test('the level follows the percentage', () => {
   assert.equal(core.band(null), null);
-  assert.equal(core.band(0), 'initial');
-  assert.equal(core.band(29), 'initial');
-  assert.equal(core.band(30), 'developing');
-  assert.equal(core.band(59), 'developing');
-  assert.equal(core.band(60), 'defined');
-  assert.equal(core.band(84), 'defined');
-  assert.equal(core.band(85), 'managed');
-  assert.equal(core.band(100), 'managed');
+  assert.equal(core.band(0), 'low');
+  assert.equal(core.band(29), 'low');
+  assert.equal(core.band(30), 'fair');
+  assert.equal(core.band(59), 'fair');
+  assert.equal(core.band(60), 'good');
+  assert.equal(core.band(84), 'good');
+  assert.equal(core.band(85), 'high');
+  assert.equal(core.band(100), 'high');
 });
 
 test('evaluate computes readiness over applicable controls only', () => {
@@ -25,7 +25,7 @@ test('evaluate computes readiness over applicable controls only', () => {
   const ev = core.evaluate(b, a);
   // 3 applicable and assessed in domain 1: 1 + 0.5 + 0 = 1.5 / 3 = 50
   assert.equal(ev.overall.readiness, 50);
-  assert.equal(ev.overall.band, 'developing');
+  assert.equal(ev.overall.band, 'fair');
   assert.equal(ev.overall.counts.implemented, 1);
   assert.equal(ev.overall.counts.partial, 1);
   assert.equal(ev.overall.counts.not_implemented, 1);

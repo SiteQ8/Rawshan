@@ -4,12 +4,12 @@ export const SCHEMA = 'ecc-register/1';
 export const STATUSES = ['implemented', 'partial', 'not_implemented', 'not_applicable'];
 export const SCORE = { implemented: 1, partial: 0.5, not_implemented: 0 };
 
-// Readiness bands. A percentage over applicable controls maps to a maturity label.
+// Four levels of readiness, by the percentage over the applicable controls.
 export const BANDS = [
-  { id: 'initial', min: 0 },
-  { id: 'developing', min: 30 },
-  { id: 'defined', min: 60 },
-  { id: 'managed', min: 85 },
+  { id: 'low', min: 0 },
+  { id: 'fair', min: 30 },
+  { id: 'good', min: 60 },
+  { id: 'high', min: 85 },
 ];
 
 export function band(pct) {
